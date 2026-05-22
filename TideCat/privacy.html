@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TideCat · 隐私协议 / Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --text: #0d2444;
+    --muted: #6b7280;
+    --accent: #ff9a4a;
+    --link: #2e78c7;
+    --border: #e5e7eb;
+    --section-bg: #fafafa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a1530;
+      --card: #142745;
+      --text: #f5f2ec;
+      --muted: #9ba3b4;
+      --accent: #ffb37a;
+      --link: #7ab8e5;
+      --border: #1f3358;
+      --section-bg: #0e1f3c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding: 24px 16px 64px;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 12px 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    position: sticky;
+    top: 16px;
+    z-index: 10;
+  }
+  .nav a.home {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+  }
+  .lang-switch button {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    margin-left: 4px;
+  }
+  .lang-switch button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  article {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 28px;
+    margin-bottom: 16px;
+  }
+  article.hidden { display: none; }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 24px;
+  }
+  h2 {
+    font-size: 18px;
+    margin: 32px 0 8px;
+    color: var(--text);
+  }
+  h2:first-of-type { margin-top: 12px; }
+  p { margin: 0 0 12px; color: var(--text); }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); }
+  .footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 24px;
+  }
+  @media (max-width: 480px) {
+    article { padding: 24px 20px; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="nav">
+    <a class="home" href="./">← TideCat</a>
+    <div class="lang-switch">
+      <button id="btn-zh" class="active" onclick="switchLang('zh')">中文</button>
+      <button id="btn-en" onclick="switchLang('en')">English</button>
+    </div>
+  </div>
+
+  <article id="article-zh">
+    <h1>TideCat 隐私协议</h1>
+    <p class="updated">最后更新：2026 年 5 月</p>
+
+    <p>我们高度重视您的隐私。本隐私协议说明 TideCat 收集、使用和保护您信息的方式。</p>
+
+    <h2>一、我们收集的信息</h2>
+    <ul>
+      <li><strong>钓点位置信息：</strong>您手动添加的钓点经纬度数据，仅保存在您的设备本地。</li>
+      <li><strong>设置信息：</strong>系统语言、应用主题、PRO 购买状态等，保存在您的设备本地。</li>
+      <li><strong>设备位置：</strong>仅在您主动使用"地图选点"或"定位"功能时获取一次，用于辅助选取钓点；不会持续追踪。</li>
+    </ul>
+
+    <h2>二、我们不收集的信息</h2>
+    <ul>
+      <li>我们不收集您的姓名、电话、邮箱（除非您主动通过意见反馈发送邮件）、社交账号或其它身份识别信息。</li>
+      <li>我们不进行任何形式的用户行为追踪或广告分析。</li>
+    </ul>
+
+    <h2>三、第三方服务</h2>
+    <ul>
+      <li>天气数据来自 Apple WeatherKit。其使用须遵守 Apple 的相关协议。</li>
+      <li>海况数据来自 Open-Meteo Marine (FES2014)。</li>
+      <li>地图功能由 Apple MapKit 提供。</li>
+      <li>内购由 Apple StoreKit 处理；开发者不接触您的支付信息。</li>
+    </ul>
+
+    <h2>四、数据存储</h2>
+    <p>您的所有数据保存在您的 iOS 设备上。我们没有服务器，也不接收或存储您的任何数据。</p>
+
+    <h2>五、您的权利</h2>
+    <p>您可以随时通过 iOS"设置 → 隐私 → 定位服务"撤销定位权限。卸载本应用即可清除所有本地数据。</p>
+
+    <h2>六、协议变更</h2>
+    <p>我们可能更新本隐私协议，更新后会通过应用版本更新通知您。</p>
+
+    <h2>七、联系方式</h2>
+    <p><a href="mailto:recarp@163.com">recarp@163.com</a></p>
+  </article>
+
+  <article id="article-en" class="hidden">
+    <h1>TideCat Privacy Policy</h1>
+    <p class="updated">Last updated: May 2026</p>
+
+    <p>We take your privacy seriously. This Privacy Policy explains how TideCat collects, uses, and protects your information.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Fishing spot locations:</strong> latitude/longitude you manually add. Stored locally on your device.</li>
+      <li><strong>Settings:</strong> system language, theme, PRO purchase status. Stored locally on your device.</li>
+      <li><strong>Device location:</strong> only when you actively use Map Picker or Locate, fetched once to help pick a spot. No continuous tracking.</li>
+    </ul>
+
+    <h2>2. Information We Do Not Collect</h2>
+    <ul>
+      <li>We do not collect your name, phone, email (unless you contact us via Feedback), social handles, or any other identifying information.</li>
+      <li>We do not perform any behavioral tracking or ad analytics.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <ul>
+      <li>Weather data is provided by Apple WeatherKit, subject to Apple's terms.</li>
+      <li>Marine data is provided by Open-Meteo Marine (FES2014).</li>
+      <li>Maps are powered by Apple MapKit.</li>
+      <li>In-app purchases are processed by Apple StoreKit; the developer does not handle your payment information.</li>
+    </ul>
+
+    <h2>4. Data Storage</h2>
+    <p>All your data is stored on your iOS device. We operate no server and do not receive or store any of your data.</p>
+
+    <h2>5. Your Rights</h2>
+    <p>You can revoke location permission at any time via iOS Settings → Privacy → Location Services. Uninstalling the app removes all local data.</p>
+
+    <h2>6. Changes</h2>
+    <p>We may update this Privacy Policy. Updates will be communicated via app version updates.</p>
+
+    <h2>7. Contact</h2>
+    <p><a href="mailto:recarp@163.com">recarp@163.com</a></p>
+  </article>
+
+  <div class="footer">
+    © 2026 TideCat · <a href="terms.html">服务协议 / Terms of Service</a>
+  </div>
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.getElementById('article-zh').classList.toggle('hidden', lang !== 'zh');
+    document.getElementById('article-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = (lang === 'en') ? 'en' : 'zh-CN';
+    history.replaceState(null, '', lang === 'en' ? '#en' : '#zh');
+  }
+  if (location.hash === '#en' || (location.hash === '' && (navigator.language || '').toLowerCase().indexOf('zh') === -1)) {
+    switchLang('en');
+  }
+</script>
+</body>
+</html>

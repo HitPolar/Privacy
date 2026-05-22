@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TideCat · 用户协议 / Terms of Service</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --text: #0d2444;
+    --muted: #6b7280;
+    --accent: #ff9a4a;
+    --link: #2e78c7;
+    --border: #e5e7eb;
+    --section-bg: #fafafa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a1530;
+      --card: #142745;
+      --text: #f5f2ec;
+      --muted: #9ba3b4;
+      --accent: #ffb37a;
+      --link: #7ab8e5;
+      --border: #1f3358;
+      --section-bg: #0e1f3c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding: 24px 16px 64px;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 12px 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    position: sticky;
+    top: 16px;
+    z-index: 10;
+  }
+  .nav a.home {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+  }
+  .lang-switch button {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    margin-left: 4px;
+  }
+  .lang-switch button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  article {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 28px;
+    margin-bottom: 16px;
+  }
+  article.hidden { display: none; }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 24px;
+  }
+  h2 {
+    font-size: 18px;
+    margin: 32px 0 8px;
+    color: var(--text);
+  }
+  h2:first-of-type { margin-top: 12px; }
+  p { margin: 0 0 12px; color: var(--text); }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); }
+  .footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 24px;
+  }
+  @media (max-width: 480px) {
+    article { padding: 24px 20px; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="nav">
+    <a class="home" href="./">← TideCat</a>
+    <div class="lang-switch">
+      <button id="btn-zh" class="active" onclick="switchLang('zh')">中文</button>
+      <button id="btn-en" onclick="switchLang('en')">English</button>
+    </div>
+  </div>
+
+  <article id="article-zh">
+    <h1>TideCat 用户协议</h1>
+    <p class="updated">最后更新：2026 年 5 月</p>
+
+    <p>欢迎使用 TideCat。本协议是您（"用户"）与 TideCat 开发者就 TideCat 应用程序的使用所订立的协议。下载、安装或使用本应用即表示您已阅读并同意本协议全部条款。</p>
+
+    <h2>一、服务内容</h2>
+    <p>TideCat 提供海岸路亚钓鱼相关的潮汐、海况、天气信息查询服务。本应用提供的信息仅供参考，不构成专业航海建议、安全保障或渔获承诺。</p>
+
+    <h2>二、用户责任</h2>
+    <ul>
+      <li>使用本应用前请确认当地天气、海况、潮汐情况；本应用的数据可能存在延迟或偏差。</li>
+      <li>钓鱼活动存在固有风险（落水、滑倒、雷击、潮水变化等），用户需自行评估并对自己的安全负责。</li>
+      <li>请遵守当地渔业法规、海岸保护规定及景区管理要求，不得在禁止区域作业。</li>
+      <li>不得将本应用用于非法用途，包括但不限于侵犯他人权益、违反公序良俗。</li>
+    </ul>
+
+    <h2>三、知识产权</h2>
+    <p>本应用的所有内容（包括但不限于源代码、设计、图标、文案、UI 样式）均为 TideCat 开发者所有。未经授权不得复制、修改、传播、商用或反编译。</p>
+
+    <h2>四、免责声明</h2>
+    <p>本应用提供的潮汐、天气、海况数据来源于公开气象服务（Open-Meteo Marine、Apple WeatherKit 等），仅供参考。开发者不对数据的准确性、完整性、及时性承担任何明示或默示的保证，亦不对因使用本应用造成的任何直接或间接损失（包括但不限于人身伤害、财产损失、空跑路程）承担责任。</p>
+
+    <h2>五、内购与退款</h2>
+    <p>TideCat PRO 为一次性买断的非订阅型内购，解锁后所有主题和未来主题永久可用。内购由 Apple App Store 处理；退款请通过 Apple 官方渠道申请，开发者不直接处理退款。</p>
+
+    <h2>六、协议变更</h2>
+    <p>开发者有权根据需要调整本协议，调整后通过应用版本更新发布。继续使用即视为接受新协议。如不同意新协议，请停止使用并卸载本应用。</p>
+
+    <h2>七、终止</h2>
+    <p>用户可随时通过卸载本应用终止使用本服务。开发者保留在用户严重违反本协议时单方终止服务的权利。</p>
+
+    <h2>八、联系方式</h2>
+    <p>如有疑问，请通过应用内"意见反馈"或邮箱 <a href="mailto:recarp@163.com">recarp@163.com</a> 联系我们。</p>
+  </article>
+
+  <article id="article-en" class="hidden">
+    <h1>TideCat Terms of Service</h1>
+    <p class="updated">Last updated: May 2026</p>
+
+    <p>Welcome to TideCat. These Terms of Service ("Terms") govern your access to and use of the TideCat application. By downloading, installing, or using the app, you acknowledge that you have read and agree to these Terms.</p>
+
+    <h2>1. Service</h2>
+    <p>TideCat provides reference information on tides, marine conditions, and weather for coastal lure fishing. The information is for general reference only and does not constitute professional maritime advice, safety assurance, or any guarantee of fishing results.</p>
+
+    <h2>2. User Responsibilities</h2>
+    <ul>
+      <li>Verify local weather, sea state, and tide conditions before fishing; data may be delayed or inaccurate.</li>
+      <li>Fishing involves inherent risks (drowning, slipping, lightning, sudden tide changes, etc.). You are responsible for assessing risks and your own safety.</li>
+      <li>Comply with local fishery regulations, coastal protection rules, and access restrictions. Do not fish in prohibited areas.</li>
+      <li>Do not use the app for unlawful purposes, including but not limited to infringing others' rights or violating public order.</li>
+    </ul>
+
+    <h2>3. Intellectual Property</h2>
+    <p>All content within the app (including source code, design, icons, copy, UI styles) is owned by the TideCat developer. Unauthorized reproduction, modification, distribution, commercial use, or reverse-engineering is prohibited.</p>
+
+    <h2>4. Disclaimer</h2>
+    <p>Tide, weather, and marine data are sourced from public meteorological services (Open-Meteo Marine, Apple WeatherKit, etc.) and provided as-is. The developer makes no warranty—express or implied—as to accuracy, completeness, or timeliness, and is not liable for any direct or indirect losses (including personal injury, property damage, or wasted travel) arising from your use of the app.</p>
+
+    <h2>5. In-App Purchase and Refunds</h2>
+    <p>TideCat PRO is a one-time, non-subscription unlock granting permanent access to all current and future themes. Purchases are processed by the Apple App Store; refund requests must be submitted through Apple's official channels — the developer does not process refunds directly.</p>
+
+    <h2>6. Changes</h2>
+    <p>The developer may update these Terms as needed; updates take effect via app version updates. Continued use constitutes acceptance. If you do not agree with the updated Terms, please stop using the app and uninstall it.</p>
+
+    <h2>7. Termination</h2>
+    <p>You may terminate this service at any time by uninstalling the app. The developer reserves the right to unilaterally terminate service if a user materially breaches these Terms.</p>
+
+    <h2>8. Contact</h2>
+    <p>For questions, please use the in-app Feedback option or email <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+  </article>
+
+  <div class="footer">
+    © 2026 TideCat · <a href="privacy.html">隐私协议 / Privacy Policy</a>
+  </div>
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.getElementById('article-zh').classList.toggle('hidden', lang !== 'zh');
+    document.getElementById('article-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = (lang === 'en') ? 'en' : 'zh-CN';
+    history.replaceState(null, '', lang === 'en' ? '#en' : '#zh');
+  }
+  if (location.hash === '#en' || (location.hash === '' && (navigator.language || '').toLowerCase().indexOf('zh') === -1)) {
+    switchLang('en');
+  }
+</script>
+</body>
+</html>

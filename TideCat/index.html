@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TideCat</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --text: #0d2444;
+    --muted: #6b7280;
+    --accent: #ff9a4a;
+    --link: #2e78c7;
+    --border: #e5e7eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a1530;
+      --card: #142745;
+      --text: #f5f2ec;
+      --muted: #9ba3b4;
+      --accent: #ffb37a;
+      --link: #7ab8e5;
+      --border: #1f3358;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 40px 32px;
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 6px;
+    letter-spacing: -0.02em;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 5px;
+    vertical-align: 4px;
+    margin-left: 4px;
+  }
+  p.tagline {
+    color: var(--muted);
+    margin: 0 0 32px;
+    font-size: 15px;
+  }
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .links a {
+    display: block;
+    padding: 14px 20px;
+    background: transparent;
+    color: var(--link);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-weight: 500;
+    transition: background 0.15s ease;
+  }
+  .links a:hover {
+    background: rgba(46, 120, 199, 0.08);
+  }
+  .footer {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 24px;
+  }
+  .footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>TideCat<span class="badge">PRO</span></h1>
+    <p class="tagline">潮起，鱼归 · Tides Rise, Fish Return</p>
+    <div class="links">
+      <a href="privacy.html">隐私协议 · Privacy Policy</a>
+      <a href="terms.html">用户协议 · Terms of Service</a>
+      <a href="https://apps.apple.com/app/id6771727826">在 App Store 下载 · Download on the App Store</a>
+    </div>
+    <div class="footer">
+      Contact · 联系我们：<a href="mailto:recarp@163.com">recarp@163.com</a>
+    </div>
+  </div>
+</body>
+</html>
