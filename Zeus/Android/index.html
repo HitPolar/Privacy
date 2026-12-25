@@ -7,58 +7,602 @@
 <title>Zeus Android 隐私政策 · Privacy Policy</title>
 <style>
 body { max-width: 46rem; margin: auto; padding: 1rem 1.25rem 3rem; font: 1rem/1.65 system-ui, sans-serif; overflow-wrap: anywhere; }
-nav { display: flex; gap: 1.5rem; }
+nav { display: flex; gap: .4rem 1rem; flex-wrap: wrap; }
 h1 { line-height: 1.2; } h2 { font-size: 1.1rem; margin: 1.45rem 0 .25rem; }
 p { margin: .35rem 0 .8rem; } hr { margin: 2rem 0; }
 a { color: #006c60; } @media (prefers-color-scheme: dark) { a { color: #76e4c5; } }
 </style>
 </head>
 <body>
-<nav aria-label="语言 / Language"><a href="#zh" lang="zh-CN">简体中文</a><a href="#en" lang="en">English</a></nav>
-<article id="zh" lang="zh-CN">
+<nav aria-label="语言 / Language">
+<a href="#zh-Hans" lang="zh-Hans">简体中文</a>
+<a href="#zh-Hant" lang="zh-Hant">繁體中文</a>
+<a href="#en" lang="en">English</a>
+<a href="#ar" lang="ar">العربية</a>
+<a href="#cs" lang="cs">Čeština</a>
+<a href="#da" lang="da">Dansk</a>
+<a href="#de" lang="de">Deutsch</a>
+<a href="#el" lang="el">Ελληνικά</a>
+<a href="#es" lang="es">Español</a>
+<a href="#fi" lang="fi">Suomi</a>
+<a href="#fr" lang="fr">Français</a>
+<a href="#hu" lang="hu">Magyar</a>
+<a href="#id" lang="id">Bahasa Indonesia</a>
+<a href="#it" lang="it">Italiano</a>
+<a href="#ja" lang="ja">日本語</a>
+<a href="#ko" lang="ko">한국어</a>
+<a href="#ms" lang="ms">Bahasa Melayu</a>
+<a href="#nb" lang="nb">Norsk bokmål</a>
+<a href="#nl" lang="nl">Nederlands</a>
+<a href="#pl" lang="pl">Polski</a>
+<a href="#pt-BR" lang="pt-BR">Português (Brasil)</a>
+<a href="#pt-PT" lang="pt-PT">Português (Portugal)</a>
+<a href="#ru" lang="ru">Русский</a>
+<a href="#sv" lang="sv">Svenska</a>
+<a href="#th" lang="th">ไทย</a>
+<a href="#tr" lang="tr">Türkçe</a>
+<a href="#uk" lang="uk">Українська</a>
+<a href="#vi" lang="vi">Tiếng Việt</a>
+</nav>
+<a id="zh"></a>
+<article id="zh-Hans" lang="zh-Hans">
 <h1>Zeus Android 隐私政策</h1>
-<p>生效日期为 2026 年 12 月 11 日。适用于 Zeus Android 应用（com.ssh.an.zeus）及其桌面小组件。个人信息处理者为高阳（HitPolar），联系邮箱为 <a href="mailto:recarp@163.com">recarp@163.com</a>。</p>
-<h2>连接服务器与本机保存</h2>
-<p>Zeus 根据你配置的服务器和跳板地址，通过 SSH 和 SFTP 将用户名、认证数据、命令或文件发送给你指定或选中的目标。你可以查看服务端数据、选择记录终端会话，或保存服务器配置、凭据、传输队列、监控历史及片段。监控和小组件可按你启用的设置通过 SSH 采样，并在设备上显示读数与本地告警。SSH 密码、私钥和口令由 Android 密钥库保护；备份由你主动导出到选中的文件位置，备份不包含 SSH 密码或私钥。Zeus 的反馈服务不会自动接收服务器内容、指令、密码或私钥。</p>
-<h2>华为帐号、一次性买断与恢复购买</h2>
-<p>你可以选择使用华为帐号登录。Zeus 使用返回的帐号标识和昵称显示登录状态，并使用华为返回的已签名购买回执确认、缓存和恢复 Zeus Pro 权益。此前登录的帐号可在同意本政策后恢复登录及权益。华为处理付款和退款，Zeus 不接收银行卡资料或支付密码。华为帐号和购买功能可能启动 HMS Core，购买时由华为展示收银台。</p>
-<h2>第三方 SDK 和信息共享清单</h2>
-<ul>
-<li><strong>华为联运应用 SDK（版本更新）</strong>（华为软件技术有限公司）。同意本政策后，Zeus 启动时向华为查询应用包名和版本是否有更新。SDK 可能处理应用基本信息、设备标识符、品牌、类型、系统版本、国家码及应用使用信息。SDK 可通过华为应用市场获取服务地区。若有更新，你可选择打开华为应用市场更新。如果需要安装华为应用市场或 HMS Core，系统可能要求你授予安装权限。<a href="https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/appgallerykit-app-sdk-security-0000001714810945/">华为联运应用 SDK 隐私声明</a></li>
-<li><strong>华为帐号 SDK</strong>（华为软件技术有限公司）。华为为提供帐号授权登录处理帐号信息、联系方式及应用信息。联系方式属于华为服务处理范围，Zeus 使用返回的帐号标识和昵称。<a href="https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/sdk-data-security-forandroid-0000001695031596">华为帐号 SDK 隐私声明</a></li>
-<li><strong>华为应用内支付 SDK</strong>（华为软件技术有限公司）。华为处理交易记录以完成支付。Zeus 使用应用、商品、订单状态、金额及签名等回执数据核验和恢复权益。<a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/sdk-data-security-0000001050044906/">华为应用内支付 SDK 隐私声明</a></li>
-</ul>
-<p>你指定的 SSH／SFTP 服务器与文件位置接收你主动连接或传输的数据。提交反馈时，Zeus 的 recarp.site 服务接收下文所列的反馈数据。Zeus 不使用上述信息投放广告或进行跨应用追踪。</p>
-<h2>意见反馈</h2>
-<p>主动发送反馈或回复时，Zeus 会通过 HTTPS 将填写的文字、主动选择的最多两张图片，以及反馈类别、界面语言和请求编号发送到 recarp.site。服务使用安装专属的匿名凭证来识别反馈和回复。未提交的文字和图片草稿留在设备。已提交的反馈及附件在处理问题、提供历史对话所需的期限内保存在服务器，依法需要留存的除外。你可以请求查阅、更正、复制或删除已提交内容。卸载应用不会删除服务器上已提交的反馈。</p>
-<h2>系统权限与后台行为</h2>
-<p>网络和网络状态用于服务器连接、检测断线、帐号登录、内购和反馈。选择文件或照片时使用 Android 系统选择器，仅访问你所选的文件、目录或图片。启用应用锁时由 Android 设备锁或生物识别验证，Zeus 只接收验证结果。只有启用资源告警时才有通知用途。系统可在设备重启后恢复你已启用的后台告警任务；未同意或撤回同意时 Zeus 会暂停后台采样和小组件读数。</p>
-<h2>保存期限与个人信息权利</h2>
-<p>本机档案、凭据、手动保留的传输记录及会话日志按功能需要保留，可通过对应功能或系统的应用存储设置删除。可在「设置 → 凭据与隐私 → 隐私政策」查看本政策或撤回同意。撤回后会停止使用 Zeus 的连接、帐号、内购和反馈功能，保留本机档案及华为侧的购买记录。你也可以通过该页的联系方式请求查阅、更正、复制或删除信息，或者投诉；Zeus 将在收到请求后 15 个工作日内答复。华为帐号的授权管理、帐号注销和交易记录按相应华为服务规则办理。</p>
-<p>本政策变更后会更新生效日期。涉及个人信息处理的重大变化会在应用内重新征求同意。不满 14 周岁的用户应由监护人阅读并同意后使用涉及个人信息的功能。</p>
+<p>第 2 版，自本版发布之日起生效。本政策适用于 Zeus Android 应用（com.ssh.an.zeus）及其桌面小组件。个人信息处理者为高阳（HitPolar），联系邮箱为 <a href="mailto:recarp@163.com">recarp@163.com</a>。</p>
+<h2>连接与本机存储</h2>
+<p>Zeus 通过 SSH 和 SFTP 向你指定的服务器和跳板机发送连接所需的用户名、认证信息，并按你的操作传输命令和文件。你可在本机保存服务器配置、凭据、传输队列、监控历史和命令片段，也可选择记录终端会话。Android 密钥库保护 SSH 密码、私钥和私钥口令。手动导出的备份保存在你选择的位置，不包含 SSH 密码或私钥。</p>
+<h2>付费下载</h2>
+<p>你在 <a href="https://policies.google.com/privacy?hl=zh-CN">Google Play</a> 付费下载 Zeus 后即可使用全部功能，无需在应用内登录或另行购买。商店管理付款、购买记录和退款。Zeus 不读取银行卡信息或支付密码。</p>
+<h2>数据共享</h2>
+<p>你选择的服务器和文件位置会接收你传输的内容。Zeus 不会自动向反馈服务发送服务器内容、命令、密码或私钥，也不会用这些信息投放广告或进行跨应用追踪。</p>
+<h2>匿名反馈</h2>
+<p>首次发送反馈时，Zeus 在本机为这次安装生成并保存随机凭证，通过 HTTPS 向 recarp.site 的 Zeus 专用服务验证。该凭证与设备标识和商店账号无关，用于查看历史对话、回复和已读状态。卸载或清除应用数据后，你将失去这些对话的访问权，服务器上的记录不会自动删除。</p>
+<p>草稿保存在本机。发送时，服务会收到文字、你选择的图片（每条最多两张）、反馈类别、应用语言和请求编号。请勿附上密码等敏感内容。服务通过带密钥的 IP 地址摘要短期限制请求频率，不保存原始 IP 地址。服务仅在处理问题和提供对话历史所需的期限内保存消息和附件，法律另有要求的除外。</p>
+<h2>系统权限与后台活动</h2>
+<p>网络和连接状态用于服务器连接、重连和反馈。系统选择器只授权访问你选择的文件、目录或图片。使用应用锁时，Zeus 只接收系统提供的设备解锁或生物识别验证结果。启用监控或小组件后，Zeus 可通过 SSH 在后台采样。资源告警可发送通知，并可在设备重启后恢复。</p>
+<h2>保存期限和你的权利</h2>
+<p>你可在应用中或通过系统设置删除本机资料。在设置中打开「隐私政策」可撤回同意。未同意或撤回后，Zeus 暂停连接、后台采样、小组件读数和反馈，已保存的资料仍留在本机。</p>
+<p>你可通过上方邮箱请求查阅、更正、复制或删除信息，或提出投诉。涉及反馈时，可附上对话中的反馈编号。我们将在 15 个工作日内答复。政策更新时会注明生效时间，重大变更会重新征求同意。未满 14 周岁的用户使用涉及个人信息的功能前，应由监护人阅读并同意本政策。</p>
+<aside id="delete-zh-Hans"><a href="mailto:recarp@163.com?subject=%E7%94%B3%E8%AF%B7%E5%88%A0%E9%99%A4%20Zeus%20%E5%8F%8D%E9%A6%88%E5%8F%8A%E9%99%84%E4%BB%B6">申请删除 Zeus 反馈及附件</a></aside>
+</article>
+<hr>
+<article id="zh-Hant" lang="zh-Hant">
+<h1>Zeus Android 隱私政策</h1>
+<p>第 2 版，自本版發布之日起生效。本政策適用於 Zeus Android 應用程式（com.ssh.an.zeus）及其主畫面小工具。個人資料管理者為高陽（HitPolar），聯絡信箱為 <a href="mailto:recarp@163.com">recarp@163.com</a>。</p>
+<h2>連線與本機儲存</h2>
+<p>Zeus 透過 SSH 和 SFTP 向你指定的伺服器與跳板主機傳送連線所需的使用者名稱和驗證資料，並依你的操作傳送指令與檔案。你可在本機儲存伺服器設定、憑證、傳輸佇列、監控記錄和指令片段，也可選擇記錄終端機工作階段。Android 金鑰庫保護 SSH 密碼、私密金鑰及其密碼。手動匯出的備份儲存在你選擇的位置，不含 SSH 密碼或私密金鑰。</p>
+<h2>付費下載</h2>
+<p>在 <a href="https://policies.google.com/privacy?hl=zh-TW">Google Play</a> 付費下載 Zeus 後即可使用全部功能，無須在應用程式內登入或另行購買。商店管理付款、購買記錄和退款。Zeus 不會讀取信用卡資料或付款密碼。</p>
+<h2>資料分享</h2>
+<p>你選擇的伺服器和檔案位置會收到你傳送的內容。Zeus 不會自動將伺服器內容、指令、密碼或私密金鑰傳給回饋服務，也不會利用這些資料投放廣告或跨應用程式追蹤。</p>
+<h2>匿名意見回饋</h2>
+<p>首次傳送回饋時，Zeus 在本機為這次安裝產生並儲存隨機憑證，透過 HTTPS 向 recarp.site 的 Zeus 專用服務驗證。這份憑證與裝置識別碼和商店帳號無關，用於查看過去的對話、回覆與已讀狀態。解除安裝或清除應用程式資料後，你將無法再次存取這些對話，伺服器上的記錄不會自動刪除。</p>
+<p>草稿保存在本機。送出時，服務會收到文字、你選取的圖片（每則最多兩張）、回饋類別、應用程式語言與請求編號。請勿附上密碼等敏感資料。服務以金鑰計算 IP 位址摘要，短期限制請求頻率，不保存原始 IP 位址。訊息和附件只在處理問題與提供對話記錄所需的期間內保留，法律另有規定者除外。</p>
+<h2>系統權限與背景活動</h2>
+<p>網路與連線狀態用於連線至伺服器、重新連線和傳送回饋。系統選擇器只授權存取你選取的檔案、資料夾或相片。使用應用程式鎖時，Zeus 只接收系統提供的裝置解鎖或生物辨識驗證結果。啟用監控或小工具後，Zeus 可透過 SSH 在背景取樣。資源警示可傳送通知，並可在裝置重新啟動後恢復。</p>
+<h2>保存期限與你的權利</h2>
+<p>你可在應用程式中或透過系統設定刪除本機資料。在設定中開啟「隱私權政策」可撤回同意。尚未同意或撤回後，Zeus 暫停連線、背景取樣、小工具讀數和回饋，已儲存的資料仍留在本機。</p>
+<p>你可透過上方信箱要求查閱、更正、複製或刪除資料，或提出申訴。如涉及回饋，可附上對話中的回饋編號。我們將於 15 個工作日內回覆。政策更新時會註明生效時間，重大變更會重新徵求同意。未滿 14 歲的使用者使用涉及個人資料的功能前，應由監護人閱讀並同意本政策。</p>
+<aside id="delete-zh-Hant"><a href="mailto:recarp@163.com?subject=%E7%94%B3%E8%AB%8B%E5%88%AA%E9%99%A4%20Zeus%20%E5%9B%9E%E9%A5%8B%E8%88%87%E9%99%84%E4%BB%B6">申請刪除 Zeus 回饋與附件</a></aside>
 </article>
 <hr>
 <article id="en" lang="en">
 <h1>Zeus Android Privacy Policy</h1>
-<p>Effective December 11, 2026. This policy applies to the Zeus Android app (com.ssh.an.zeus) and its home screen widgets. The personal information controller is Gao Yang (HitPolar). Contact <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
-<h2>Server connections and local storage</h2>
-<p>Zeus uses SSH and SFTP to send usernames, authentication data, commands, or files to the servers, jump hosts, or destinations you select. You can view server data, choose to record terminal sessions, and save server profiles, credentials, the transfer queue, monitoring history, and snippets. When enabled, monitoring and widgets can sample via SSH and display readings and local alerts. Android Keystore protects saved SSH passwords, private keys, and passphrases. Manual backups go to the file location you select and exclude SSH passwords and private keys. Zeus does not automatically send server content, commands, passwords, or private keys to its feedback service.</p>
-<h2>Huawei Account, lifetime purchases, and restoration</h2>
-<p>Huawei Account sign-in is optional. Zeus uses the returned account identifier and display name for your sign-in status. Zeus verifies, caches, and restores Pro access using signed purchase receipts. If you previously signed in, Zeus can restore your sign-in and purchase state after consent. Huawei processes payments and refunds. Zeus does not receive card details or payment passwords. Account and purchase functions can open HMS Core, and Huawei presents the checkout screen.</p>
-<h2>Third-party SDKs and data sharing</h2>
-<ul>
-<li><strong>Huawei App Service SDK (app updates)</strong> (Huawei Software Technologies Co., Ltd.). After you agree, Zeus checks its package and version with Huawei at startup. The SDK may process app information, device identifiers, brand, type, operating system, country code and usage information. The SDK can obtain the service region from AppGallery. If an update is available, you can open AppGallery to install it. Android may ask for installation permission if AppGallery or HMS Core needs to be installed. <a href="https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/appgallerykit-app-sdk-security-0000001714810945/">Huawei App Service SDK privacy statement</a></li>
-<li><strong>Huawei Account SDK</strong> (Huawei Software Technologies Co., Ltd.). Huawei processes account, contact, and app information to provide authorized sign-in. Zeus uses the returned account identifier and display name. <a href="https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/sdk-data-security-forandroid-0000001695031596">Huawei Account SDK privacy statement</a></li>
-<li><strong>Huawei In-App Purchases SDK</strong> (Huawei Software Technologies Co., Ltd.). Huawei processes transaction records to deliver payment services. Zeus checks signed receipt information including the app, item, order status, and amount to verify and restore Pro access. <a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/sdk-data-security-0000001050044906/">Huawei IAP SDK privacy statement</a></li>
-</ul>
-<p>The SSH or SFTP servers and file destinations you choose receive your connections and transfers. When you send feedback, the Zeus service at recarp.site receives the feedback data described below. Zeus does not use this information for advertising or cross-app tracking.</p>
-<h2>Feedback</h2>
-<p>When you send feedback or a reply, Zeus sends your text, up to two selected images, the feedback category, app language, and a request identifier to recarp.site over HTTPS. An installation-specific anonymous credential links feedback and replies. Unsent drafts stay on your device. Submitted feedback and attachments are stored for as long as needed to address feedback and provide conversation history, subject to applicable retention obligations. You may ask to access, correct, copy, or delete submitted content. Uninstalling the app does not delete submitted feedback from the server.</p>
-<h2>System permissions and background activity</h2>
-<p>Network access and connection status support server connections, reconnecting, Huawei sign-in, purchases, and feedback. The Android system picker grants access to the files, folders, or photos you select. Device or biometric authentication is optional and Zeus receives only the authentication result. Notifications are used for resource alerts when enabled. Android can resume configured background alerts after a device restart. Zeus pauses background sampling and hides widget readings before consent and after withdrawal.</p>
-<h2>Retention and your choices</h2>
-<p>Local profiles, credentials, saved transfer records, and session logs are retained as needed for their features. You can delete them through the relevant feature or Android app storage settings. Open Settings → Credentials &amp; Privacy → Privacy Policy to read this policy or withdraw consent. Withdrawal stops Zeus connections, account, purchase, and feedback features. Local profiles and Huawei purchase records are retained. You can contact us to access, correct, copy, or delete information, or to raise a complaint. We will respond within 15 working days of receiving your request. Huawei account authorization, account deletion, and transaction records are subject to the Huawei service policies.</p>
-<p>Changes will be reflected in the effective date. Zeus will ask for consent again before applying material changes to personal information processing. A parent or guardian should read and agree before anyone under 14 uses features involving personal information.</p>
+<p>Revision 2 takes effect on release. It covers Zeus for Android (com.ssh.an.zeus) and its home screen widgets. Gao Yang (HitPolar) is the data controller. Contact <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Connections and local storage</h2>
+<p>Zeus uses SSH and SFTP to authenticate with the servers and jump hosts you specify and to transfer commands and files at your request. You can save server profiles, credentials, transfer queues, monitoring history and snippets locally and choose to record terminal sessions. Android Keystore protects SSH passwords, private keys and passphrases. Manual backups go to the location you choose and exclude SSH passwords and private keys.</p>
+<h2>Paid download</h2>
+<p>Pay once to download Zeus from <a href="https://policies.google.com/privacy?hl=en">Google Play</a>. All features are available without signing in to Zeus or making further purchases. The store manages payments, purchase records and refunds. Zeus does not receive your card details or payment password.</p>
+<h2>Data sharing</h2>
+<p>The servers and file destinations you select receive what you send. Zeus never automatically sends server content, commands, passwords or private keys to its feedback service or uses this data for ads or cross-app tracking.</p>
+<h2>Anonymous feedback</h2>
+<p>When you first send feedback, Zeus creates and saves a random credential on this device for this installation. It uses the credential over HTTPS with the dedicated Zeus service at recarp.site to retrieve conversations, replies and read receipts. It is independent of your device ID and store account. Uninstalling Zeus or clearing app data removes your access to these conversations without deleting the server copies.</p>
+<p>Drafts stay on your device. Sending a message shares the text, up to two images you select, category, app language and request ID with the service. Please leave out sensitive details such as passwords. To limit the rate of requests for short periods, the service uses a keyed hash of the IP address without storing the address itself. The service keeps messages and attachments only as long as needed to resolve issues and provide conversation history, subject to legal retention requirements.</p>
+<h2>Permissions and background activity</h2>
+<p>Network access and status support connections, reconnection and feedback. The system picker grants access only to selected files, folders or images. For app lock, Zeus receives only the result of device or biometric authentication. Enabled monitoring and widgets can sample over SSH in the background. Resource alerts can use notifications and resume after a restart.</p>
+<h2>Retention and your rights</h2>
+<p>Delete local data in Zeus or Android settings. Open Privacy Policy in Settings to withdraw consent. Before consent and after withdrawal, Zeus suspends connections, background sampling, widget readings and feedback. Saved data stays on your device.</p>
+<p>Email us to access, correct, copy or delete data, or to make a complaint. For feedback, you can include the feedback ID shown in the conversation. We respond within 15 working days. Updates will state when they take effect. We will ask for consent again for material changes. A guardian must read and agree to this policy before anyone under 14 uses features involving personal data.</p>
+<aside id="delete-en"><a href="mailto:recarp@163.com?subject=Request%20deletion%20of%20Zeus%20feedback%20and%20attachments">Request deletion of Zeus feedback and attachments</a></aside>
+</article>
+<hr>
+<article id="ar" lang="ar" dir="rtl">
+<h1>سياسة خصوصية Zeus لنظام Android</h1>
+<p>تسري النسخة 2 عند إصدارها على تطبيق Zeus لنظام Android ‏(com.ssh.an.zeus) وأدوات الشاشة الرئيسية. المسؤول عن معالجة البيانات هو Gao Yang ‏(HitPolar). للتواصل <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>الاتصال والتخزين المحلي</h2>
+<p>يستخدم Zeus بروتوكولي SSH وSFTP للمصادقة لدى الخوادم والمضيفات الوسيطة التي تختارها ولنقل الأوامر والملفات. يمكنك حفظ إعدادات الخوادم وبيانات الدخول وقائمة النقل وسجل المراقبة ومقتطفات الأوامر محليًا وتسجيل جلسات الطرفية اختياريًا. يحمي Android Keystore كلمات مرور SSH والمفاتيح الخاصة وعبارات المرور. لا تتضمن النسخ الاحتياطية التي تصدّرها إلى الموقع المختار كلمات مرور SSH أو المفاتيح الخاصة.</p>
+<h2>تنزيل التطبيق مقابل رسوم</h2>
+<p>تدفع مرة واحدة لتنزيل Zeus من <a href="https://policies.google.com/privacy?hl=ar">Google Play</a> وتستخدم كل الميزات دون تسجيل الدخول في التطبيق أو دفع مبالغ إضافية. يدير المتجر المدفوعات وسجل المشتريات والمبالغ المستردة. لا يتلقى Zeus بيانات البطاقة أو كلمة مرور الدفع.</p>
+<h2>مشاركة البيانات</h2>
+<p>تتلقى الخوادم والوجهات المحددة ما ترسله. لا يرسل Zeus محتوى الخوادم أو الأوامر أو كلمات المرور أو المفاتيح الخاصة تلقائيًا إلى خدمة الملاحظات ولا يستخدمها للإعلان أو التتبع عبر التطبيقات.</p>
+<h2>ملاحظات دون كشف الهوية</h2>
+<p>عند إرسال أول ملاحظة ينشئ Zeus رمزًا عشوائيًا خاصًا بنسخة التطبيق المثبتة ويحفظه محليًا. يستخدمه عبر HTTPS مع خدمة Zeus في recarp.site لعرض المحادثات والردود وحالة القراءة دون ربطه بمعرّف الجهاز أو حساب المتجر. تفقد الوصول إلى السجل عند إزالة التطبيق أو مسح بياناته، وتبقى النسخة على الخادم.</p>
+<p>تبقى المسودات محليًا. عند الإرسال تتلقى الخدمة النص وصورتين تختارهما كحد أقصى والفئة ولغة التطبيق ومعرّف الطلب. لتقييد وتيرة الطلبات مؤقتًا تستخدم الخدمة بصمة بمفتاح سري لعنوان IP دون حفظ العنوان نفسه. يُحتفظ بالرسائل والمرفقات بقدر ما يتطلبه حل المشكلة وعرض السجل أو ما يفرضه القانون.</p>
+<h2>الأذونات والعمل في الخلفية</h2>
+<p>يُستخدم اتصال الشبكة وحالته للاتصال وإعادة الاتصال والملاحظات. لا يتيح منتقي النظام إلا الملفات والمجلدات والصور المختارة. يتلقى قفل التطبيق نتيجة التحقق بقفل الجهاز أو القياسات الحيوية فقط. عند التفعيل يمكن للمراقبة والأدوات جمع القراءات عبر SSH في الخلفية، ويمكن لتنبيهات الموارد إرسال إشعارات واستئناف العمل بعد إعادة التشغيل.</p>
+<h2>الاحتفاظ بالبيانات وحقوقك</h2>
+<p>يمكنك حذف البيانات المحلية في التطبيق أو إعدادات Android وسحب الموافقة من سياسة الخصوصية في الإعدادات. قبل الموافقة وبعد سحبها يعلّق Zeus الاتصالات وجمع القراءات في الخلفية وعرضها في الأدوات والملاحظات وتبقى البيانات المحلية.</p>
+<p>راسلنا لطلب الوصول إلى البيانات أو تصحيحها أو نسخها أو حذفها أو لتقديم شكوى. يمكنك إرفاق رقم الملاحظة. نرد خلال 15 يوم عمل. نبيّن تاريخ سريان التحديثات ونطلب الموافقة مجددًا عند التغييرات الجوهرية. يجب على ولي الأمر قراءة السياسة والموافقة عليها قبل استخدام من هم دون 14 سنة ميزات تتناول بيانات شخصية.</p>
+<aside id="delete-ar"><a href="mailto:recarp@163.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%20Zeus%20%D9%88%D9%85%D8%B1%D9%81%D9%82%D8%A7%D8%AA%D9%87%D8%A7">طلب حذف ملاحظات Zeus ومرفقاتها</a></aside>
+</article>
+<hr>
+<article id="cs" lang="cs">
+<h1>Zásady ochrany soukromí aplikace Zeus pro Android</h1>
+<p>Verze 2 platí ode dne vydání pro aplikaci Zeus pro Android (com.ssh.an.zeus) a její widgety. Správcem údajů je Gao Yang (HitPolar). Kontaktujte nás na <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Připojení a místní úložiště</h2>
+<p>Zeus používá SSH a SFTP k ověření na vybraných serverech a zprostředkujících hostitelích a k přenosu příkazů a souborů. Místně můžete ukládat profily, přihlašovací údaje, frontu přenosů, historii sledování a úryvky příkazů a nahrávat relace terminálu. Android Keystore chrání hesla SSH, soukromé klíče a jejich hesla. Ruční zálohy ve vybraném umístění neobsahují hesla SSH ani soukromé klíče.</p>
+<h2>Placené stažení</h2>
+<p>Za stažení z <a href="https://policies.google.com/privacy?hl=cs">Google Play</a> zaplatíte jednou. Všechny funkce jsou dostupné bez přihlášení do aplikace a dalších nákupů. Obchod spravuje platby, historii nákupů a vrácení peněz. Zeus nezískává údaje o kartě ani platební heslo.</p>
+<h2>Sdílení údajů</h2>
+<p>Vybrané servery a cílová úložiště obdrží odeslaný obsah. Zeus automaticky nepředává obsah serveru, příkazy, hesla ani soukromé klíče službě zpětné vazby a nepoužívá je pro reklamu ani sledování napříč aplikacemi.</p>
+<h2>Anonymní zpětná vazba</h2>
+<p>Při prvním odeslání vytvoří Zeus náhodný přístupový klíč pro tuto instalaci a uloží jej v zařízení. Přes HTTPS jej použije u služby Zeus na recarp.site pro přístup ke konverzacím, odpovědím a stavu přečtení. Klíč nesouvisí s ID zařízení ani s účtem obchodu. Odinstalací nebo vymazáním dat ztratíte přístup k historii, kopie na serveru však zůstane.</p>
+<p>Koncepty zůstávají v zařízení. Odesílá se text, nejvýše dva vybrané obrázky, kategorie, jazyk aplikace a ID požadavku. Pro krátkodobé omezení počtu požadavků služba používá otisk IP adresy vytvořený s tajným klíčem. Samotnou adresu neukládá. Zprávy a přílohy uchovává po dobu potřebnou k řešení problému a zobrazení historie nebo stanovenou zákonem.</p>
+<h2>Oprávnění a činnost na pozadí</h2>
+<p>Síť a její stav slouží k připojení, jeho obnovení a zpětné vazbě. Systém zpřístupní jen vybrané soubory, složky či fotografie. Zámek aplikace obdrží pouze výsledek ověření zařízením nebo biometrií. Zapnuté sledování a widgety mohou měřit na pozadí přes SSH. Upozornění na využití prostředků mohou využívat oznámení a pokračovat po restartu.</p>
+<h2>Uchovávání údajů a vaše práva</h2>
+<p>Místní údaje smažete v aplikaci či nastavení Androidu. Souhlas odvoláte v nastavení v části Zásady ochrany soukromí. Před souhlasem a po jeho odvolání se pozastaví připojení, měření na pozadí, údaje widgetů a zpětná vazba. Místní data zůstanou zachována.</p>
+<p>E-mailem požádejte o přístup, opravu, kopii či výmaz nebo podejte stížnost. Můžete připojit číslo zpětné vazby. Odpovíme do 15 pracovních dnů. Uvedeme datum účinnosti změn a u zásadních změn znovu požádáme o souhlas. U dětí do 14 let musí před použitím funkcí pracujících s osobními údaji zásady přečíst a schválit zákonný zástupce.</p>
+<aside id="delete-cs"><a href="mailto:recarp@163.com?subject=Po%C5%BE%C3%A1dat%20o%20smaz%C3%A1n%C3%AD%20zp%C4%9Btn%C3%A9%20vazby%20a%20p%C5%99%C3%ADloh%20v%20aplikaci%20Zeus">Požádat o smazání zpětné vazby a příloh v aplikaci Zeus</a></aside>
+</article>
+<hr>
+<article id="da" lang="da">
+<h1>Privatlivspolitik for Zeus til Android</h1>
+<p>Version 2 gælder fra udgivelsen for Zeus til Android (com.ssh.an.zeus) og tilhørende widgets. Gao Yang (HitPolar) er dataansvarlig. Skriv til <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Forbindelser og lokal lagring</h2>
+<p>Zeus bruger SSH og SFTP til godkendelse på de valgte servere og mellemværter og til at overføre kommandoer og filer. Du kan gemme profiler, loginoplysninger, overførselskøer, målehistorik og kodestykker lokalt og optage terminalsessioner. Android Keystore beskytter SSH-adgangskoder, private nøgler og adgangssætninger. Manuelle sikkerhedskopier gemmes det valgte sted uden SSH-adgangskoder og private nøgler.</p>
+<h2>Betalt download</h2>
+<p>Du betaler én gang for at hente Zeus fra <a href="https://policies.google.com/privacy?hl=da">Google Play</a>. Alle funktioner er tilgængelige uden login i appen eller ekstra køb. Butikken håndterer betalinger, købshistorik og tilbagebetalinger. Zeus får hverken kortoplysninger eller adgangskoder til betaling.</p>
+<h2>Deling af data</h2>
+<p>De valgte servere og filplaceringer modtager det, du sender. Zeus sender ikke automatisk serverindhold, kommandoer, adgangskoder eller private nøgler til feedbacktjenesten og bruger dem ikke til reklamer eller sporing på tværs af apps.</p>
+<h2>Anonym feedback</h2>
+<p>Første gang du sender feedback, gemmer Zeus en tilfældigt genereret adgangsnøgle til denne installation på enheden. Den bruges via HTTPS hos Zeus-tjenesten på recarp.site til at vise samtaler, svar og læsestatus. Den er uafhængig af enhedens id og din butikskonto. Afinstallation eller rydning af appdata fjerner adgangen til historikken, men sletter ikke kopien på serveren.</p>
+<p>Kladder gemmes lokalt. Ved afsendelse modtager tjenesten tekst, op til to valgte billeder, kategori, appsprog og anmodnings-id. For kortvarigt at begrænse antallet af anmodninger bruger den et aftryk af IP-adressen beregnet med en hemmelig nøgle. Selve adressen gemmes ikke. Beskeder og bilag gemmes, så længe sagsbehandling, historik eller lovgivning kræver det.</p>
+<h2>Tilladelser og baggrundsaktivitet</h2>
+<p>Netværket og dets status bruges til forbindelser, genoprettelse og feedback. Systemet giver kun adgang til valgte filer, mapper eller fotos. Applåsen modtager kun resultatet af enhedens eller den biometriske godkendelse. Aktiveret overvågning og widgets kan måle i baggrunden via SSH. Ressourcealarmer kan sende notifikationer og fortsætte efter genstart.</p>
+<h2>Opbevaring og dine rettigheder</h2>
+<p>Slet lokale data i Zeus eller Androids indstillinger. Træk samtykke tilbage under Privatlivspolitik i indstillingerne. Før samtykke og efter tilbagetrækning sættes forbindelser, baggrundsmålinger, widgetvisninger og feedback på pause. Lokale data bevares.</p>
+<p>Skriv til os for at få indsigt, rettelse, kopi eller sletning eller for at klage. Du kan angive feedbackens id. Vi svarer inden for 15 arbejdsdage. Vi oplyser ændringers ikrafttrædelsesdato og beder om nyt samtykke ved væsentlige ændringer. For børn under 14 år skal en værge læse og godkende politikken før brug af funktioner, der behandler personoplysninger.</p>
+<aside id="delete-da"><a href="mailto:recarp@163.com?subject=Anmod%20om%20sletning%20af%20feedback%20og%20bilag%20i%20Zeus">Anmod om sletning af feedback og bilag i Zeus</a></aside>
+</article>
+<hr>
+<article id="de" lang="de">
+<h1>Datenschutzerklärung für Zeus für Android</h1>
+<p>Fassung 2 gilt ab Veröffentlichung für Zeus für Android (com.ssh.an.zeus) und die zugehörigen Widgets. Verantwortlich ist Gao Yang (HitPolar). Sie erreichen uns unter <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Verbindungen und lokale Speicherung</h2>
+<p>Zeus nutzt SSH und SFTP zur Anmeldung bei ausgewählten Servern und Sprunghosts sowie zur Übertragung von Befehlen und Dateien. Profile, Zugangsdaten, Übertragungswarteschlangen, Messverläufe und Befehlsfragmente können Sie lokal speichern und Terminalsitzungen auf Wunsch aufzeichnen. Android Keystore schützt SSH-Passwörter, private Schlüssel und Passphrasen. Manuelle Sicherungen am gewählten Speicherort enthalten keine SSH-Passwörter oder privaten Schlüssel.</p>
+<h2>Kostenpflichtiger Download</h2>
+<p>Für den Download bei <a href="https://policies.google.com/privacy?hl=de">Google Play</a> zahlen Sie einmalig. Alle Funktionen stehen ohne Anmeldung in der App oder weitere Käufe zur Verfügung. Der Store verwaltet Zahlungen, Kaufverlauf und Erstattungen. Zeus erhält weder Kartendaten noch Zahlungspasswörter.</p>
+<h2>Datenweitergabe</h2>
+<p>Die gewählten Server und Speicherorte erhalten die übertragenen Inhalte. Zeus übermittelt Serverinhalte, Befehle, Passwörter und private Schlüssel nicht automatisch an den Feedbackdienst und nutzt sie weder für Werbung noch für appübergreifendes Tracking.</p>
+<h2>Anonymes Feedback</h2>
+<p>Beim ersten Senden von Feedback erstellt und speichert Zeus lokal einen zufälligen Zugangsschlüssel für diese Installation. Über HTTPS ermöglicht er beim Zeus-Dienst auf recarp.site den Zugriff auf Unterhaltungen, Antworten und Lesestatus. Er ist unabhängig von Gerätekennung und Store-Konto. Durch Deinstallation oder Löschen der App-Daten verlieren Sie den Zugriff auf den Verlauf. Die Kopie auf dem Server bleibt bestehen.</p>
+<p>Entwürfe bleiben lokal. Beim Senden erhält der Dienst Text, bis zu zwei ausgewählte Bilder, Kategorie, App-Sprache und Anfragekennung. Zur kurzfristigen Begrenzung der Anfragerate nutzt er einen mit einem geheimen Schlüssel berechneten Hashwert der IP-Adresse. Die Adresse selbst wird nicht gespeichert. Nachrichten und Anhänge bleiben so lange gespeichert, wie es für die Bearbeitung, den Verlauf oder gesetzliche Pflichten erforderlich ist.</p>
+<h2>Berechtigungen und Hintergrundaktivitäten</h2>
+<p>Netzwerk und Verbindungsstatus dienen dem Verbindungsaufbau, der Wiederverbindung und dem Feedback. Die Systemauswahl erlaubt nur Zugriff auf ausgewählte Dateien, Ordner oder Fotos. Die App-Sperre erhält nur das Ergebnis der Geräte- oder Biometrieprüfung. Aktivierte Überwachung und Widgets können per SSH im Hintergrund messen. Ressourcenwarnungen können Benachrichtigungen senden und nach einem Neustart fortgesetzt werden.</p>
+<h2>Speicherdauer und Ihre Rechte</h2>
+<p>Lokale Daten können Sie in Zeus oder den Android-Einstellungen löschen. Die Einwilligung widerrufen Sie unter „Datenschutzerklärung“ in den Einstellungen. Vor der Einwilligung und nach dem Widerruf pausieren Verbindungen, Hintergrundmessungen, Widget-Anzeigen und Feedback. Lokale Daten bleiben erhalten.</p>
+<p>Sie können per E-Mail Auskunft, Berichtigung, Kopie oder Löschung beantragen oder sich beschweren. Bei Feedback können Sie die Vorgangsnummer angeben. Wir antworten binnen 15 Arbeitstagen. Änderungen erhalten ein Gültigkeitsdatum. Bei wesentlichen Änderungen bitten wir erneut um Einwilligung. Bei Kindern unter 14 Jahren müssen Erziehungsberechtigte diese Erklärung vor Nutzung personenbezogener Funktionen lesen und ihr zustimmen.</p>
+<aside id="delete-de"><a href="mailto:recarp@163.com?subject=L%C3%B6schung%20von%20Zeus-Feedback%20und%20Anh%C3%A4ngen%20beantragen">Löschung von Zeus-Feedback und Anhängen beantragen</a></aside>
+</article>
+<hr>
+<article id="el" lang="el">
+<h1>Πολιτική απορρήτου του Zeus για Android</h1>
+<p>Η έκδοση 2 ισχύει από τη δημοσίευσή της για το Zeus για Android (com.ssh.an.zeus) και τα γραφικά στοιχεία του. Υπεύθυνος επεξεργασίας είναι ο Gao Yang (HitPolar). Επικοινωνήστε στο <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Συνδέσεις και τοπική αποθήκευση</h2>
+<p>Το Zeus χρησιμοποιεί SSH και SFTP για έλεγχο ταυτότητας στους επιλεγμένους διακομιστές και ενδιάμεσους κόμβους και για μεταφορά εντολών και αρχείων. Μπορείτε να αποθηκεύετε τοπικά προφίλ, διαπιστευτήρια, ουρές μεταφοράς, ιστορικό μετρήσεων και αποσπάσματα εντολών και να καταγράφετε συνεδρίες τερματικού. Το Android Keystore προστατεύει κωδικούς SSH, ιδιωτικά κλειδιά και συνθηματικές φράσεις. Τα χειροκίνητα αντίγραφα ασφαλείας στην επιλεγμένη θέση εξαιρούν κωδικούς SSH και ιδιωτικά κλειδιά.</p>
+<h2>Λήψη επί πληρωμή</h2>
+<p>Πληρώνετε μία φορά για τη λήψη από το <a href="https://policies.google.com/privacy?hl=el">Google Play</a>. Όλες οι λειτουργίες είναι διαθέσιμες χωρίς σύνδεση στην εφαρμογή ή άλλες αγορές. Το κατάστημα διαχειρίζεται πληρωμές, ιστορικό αγορών και επιστροφές χρημάτων. Το Zeus δεν λαμβάνει στοιχεία κάρτας ή κωδικούς πληρωμής.</p>
+<h2>Κοινοποίηση δεδομένων</h2>
+<p>Οι επιλεγμένοι διακομιστές και προορισμοί λαμβάνουν ό,τι στέλνετε. Το Zeus δεν στέλνει αυτόματα περιεχόμενο διακομιστών, εντολές, κωδικούς ή ιδιωτικά κλειδιά στην υπηρεσία σχολίων ούτε τα χρησιμοποιεί για διαφημίσεις ή παρακολούθηση μεταξύ εφαρμογών.</p>
+<h2>Ανώνυμα σχόλια</h2>
+<p>Όταν στέλνετε σχόλια για πρώτη φορά, το Zeus δημιουργεί και αποθηκεύει τοπικά ένα τυχαίο διαπιστευτήριο για την εγκατάσταση. Μέσω HTTPS παρέχει πρόσβαση σε συζητήσεις, απαντήσεις και ενδείξεις ανάγνωσης της υπηρεσίας Zeus στο recarp.site. Δεν συνδέεται με το αναγνωριστικό συσκευής ή τον λογαριασμό καταστήματος. Με απεγκατάσταση ή εκκαθάριση δεδομένων χάνετε την πρόσβαση στο ιστορικό, αλλά το αντίγραφο στον διακομιστή διατηρείται.</p>
+<p>Τα πρόχειρα μένουν στη συσκευή. Η υπηρεσία λαμβάνει το κείμενο, έως δύο επιλεγμένες εικόνες, την κατηγορία, τη γλώσσα και το αναγνωριστικό αιτήματος. Για προσωρινό περιορισμό αιτημάτων χρησιμοποιεί αποτύπωμα της διεύθυνσης IP με μυστικό κλειδί, χωρίς αποθήκευση της διεύθυνσης. Διατηρεί μηνύματα και συνημμένα όσο χρειάζεται για την επίλυση ζητημάτων, το ιστορικό ή τη συμμόρφωση με τη νομοθεσία.</p>
+<h2>Δικαιώματα και λειτουργία στο παρασκήνιο</h2>
+<p>Η σύνδεση δικτύου και η κατάστασή της εξυπηρετούν συνδέσεις, επανασύνδεση και σχόλια. Το σύστημα επιτρέπει πρόσβαση μόνο στα επιλεγμένα αρχεία, φακέλους ή φωτογραφίες. Το κλείδωμα εφαρμογής λαμβάνει μόνο το αποτέλεσμα ελέγχου συσκευής ή βιομετρικών στοιχείων. Η ενεργή παρακολούθηση και τα γραφικά στοιχεία συλλέγουν μετρήσεις στο παρασκήνιο μέσω SSH. Οι ειδοποιήσεις πόρων μπορούν να συνεχιστούν μετά την επανεκκίνηση.</p>
+<h2>Διατήρηση και δικαιώματά σας</h2>
+<p>Διαγράψτε τοπικά δεδομένα στο Zeus ή στις ρυθμίσεις Android. Ανακαλέστε τη συγκατάθεση στην Πολιτική απορρήτου στις ρυθμίσεις. Πριν από τη συγκατάθεση και μετά την ανάκληση αναστέλλονται οι συνδέσεις, οι μετρήσεις παρασκηνίου, οι ενδείξεις γραφικών στοιχείων και τα σχόλια. Τα τοπικά δεδομένα διατηρούνται.</p>
+<p>Στείλτε email για πρόσβαση, διόρθωση, αντίγραφο, διαγραφή ή παράπονο. Μπορείτε να αναφέρετε τον αριθμό σχολίου. Απαντάμε εντός 15 εργάσιμων ημερών. Αναφέρουμε την ημερομηνία ισχύος των αλλαγών και ζητάμε νέα συγκατάθεση για ουσιώδεις αλλαγές. Για παιδιά κάτω των 14 ετών ο κηδεμόνας πρέπει να διαβάσει και να αποδεχτεί την πολιτική πριν από τη χρήση λειτουργιών με προσωπικά δεδομένα.</p>
+<aside id="delete-el"><a href="mailto:recarp@163.com?subject=%CE%91%CE%AF%CF%84%CE%B7%CE%BC%CE%B1%20%CE%B4%CE%B9%CE%B1%CE%B3%CF%81%CE%B1%CF%86%CE%AE%CF%82%20%CF%83%CF%87%CE%BF%CE%BB%CE%AF%CF%89%CE%BD%20%CE%BA%CE%B1%CE%B9%20%CF%83%CF%85%CE%BD%CE%B7%CE%BC%CE%BC%CE%AD%CE%BD%CF%89%CE%BD%20%CF%84%CE%BF%CF%85%20Zeus">Αίτημα διαγραφής σχολίων και συνημμένων του Zeus</a></aside>
+</article>
+<hr>
+<article id="es" lang="es">
+<h1>Política de privacidad de Zeus para Android</h1>
+<p>La versión 2 se aplica desde su publicación a Zeus para Android (com.ssh.an.zeus) y sus widgets. El responsable del tratamiento es Gao Yang (HitPolar). Puedes escribir a <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Conexiones y almacenamiento local</h2>
+<p>Zeus usa SSH y SFTP para autenticarte en los servidores y hosts de salto elegidos y transferir comandos y archivos. Puedes guardar perfiles, credenciales, colas de transferencia, historial de monitorización y fragmentos en el dispositivo y grabar sesiones de terminal. Android Keystore protege las contraseñas SSH, las claves privadas y sus frases de acceso. Las copias manuales se guardan donde elijas y excluyen las contraseñas SSH y las claves privadas.</p>
+<h2>Descarga de pago</h2>
+<p>Pagas una vez por descargar Zeus de <a href="https://policies.google.com/privacy?hl=es">Google Play</a>. Todas las funciones están disponibles sin iniciar sesión en Zeus ni hacer más compras. La tienda gestiona pagos, historial de compras y reembolsos. Zeus no recibe los datos de tu tarjeta ni contraseñas de pago.</p>
+<h2>Datos compartidos</h2>
+<p>Los servidores y destinos que elijas reciben lo que envíes. Zeus no envía automáticamente contenido del servidor, comandos, contraseñas ni claves privadas al servicio de comentarios ni los usa para publicidad o seguimiento entre aplicaciones.</p>
+<h2>Comentarios anónimos</h2>
+<p>Al enviar tu primer comentario, Zeus genera y guarda en el dispositivo una credencial aleatoria para esta instalación. Permite consultar conversaciones, respuestas y confirmaciones de lectura por HTTPS en el servicio de Zeus en recarp.site. Es independiente del identificador del dispositivo y de tu cuenta de la tienda. Si desinstalas Zeus o borras sus datos, pierdes el acceso al historial sin que se elimine la copia del servidor.</p>
+<p>Los borradores se guardan localmente. Al enviar un mensaje compartes el texto, hasta dos imágenes elegidas, la categoría, el idioma de la aplicación y el identificador de solicitud. Para limitar temporalmente la frecuencia de solicitudes, el servicio usa una huella de la dirección IP calculada con una clave secreta, sin guardar la dirección. Conserva mensajes y adjuntos mientras sean necesarios para resolver incidencias, mostrar el historial o cumplir la ley.</p>
+<h2>Permisos y actividad en segundo plano</h2>
+<p>La red y su estado permiten conectarse, reconectarse y enviar comentarios. El selector del sistema solo da acceso a los archivos, carpetas y fotos elegidos. Al bloquear la aplicación, Zeus solo recibe el resultado de la autenticación biométrica o del dispositivo. La monitorización y los widgets activados pueden tomar muestras por SSH en segundo plano. Las alertas de recursos pueden mostrar notificaciones y reanudarse tras reiniciar.</p>
+<h2>Conservación y derechos</h2>
+<p>Puedes eliminar datos locales en Zeus o los ajustes de Android. En Ajustes, abre Política de privacidad para retirar el consentimiento. Antes de darlo y tras retirarlo se suspenden las conexiones, el muestreo en segundo plano, las lecturas de los widgets y los comentarios. Los datos locales se conservan.</p>
+<p>Escríbenos para acceder a tus datos, corregirlos, copiarlos, eliminarlos o presentar una queja. Puedes indicar el número del comentario. Respondemos en 15 días laborables. Indicaremos cuándo entran en vigor las actualizaciones y pediremos de nuevo tu consentimiento ante cambios importantes. Para menores de 14 años, el tutor debe leer y aceptar esta política antes de usar funciones que traten datos personales.</p>
+<aside id="delete-es"><a href="mailto:recarp@163.com?subject=Solicitar%20la%20eliminaci%C3%B3n%20de%20comentarios%20y%20adjuntos%20de%20Zeus">Solicitar la eliminación de comentarios y adjuntos de Zeus</a></aside>
+</article>
+<hr>
+<article id="fi" lang="fi">
+<h1>Zeus-Android-sovelluksen tietosuojakäytäntö</h1>
+<p>Versio 2 koskee julkaisusta alkaen Zeus-Android-sovellusta (com.ssh.an.zeus) ja sen widgetejä. Rekisterinpitäjä on Gao Yang (HitPolar). Yhteysosoite on <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Yhteydet ja paikallinen tallennus</h2>
+<p>Zeus käyttää SSH:ta ja SFTP:tä tunnistautumiseen valitsemillasi palvelimilla ja välityspalvelimilla sekä komentojen ja tiedostojen siirtoon. Voit tallentaa paikallisesti profiileja, tunnistetietoja, siirtojonoja, seurantahistoriaa, komentokatkelmia ja pääteistuntoja. Android Keystore suojaa SSH-salasanat, yksityiset avaimet ja tunnuslauseet. Valitsemaasi sijaintiin viedyt varmuuskopiot eivät sisällä SSH-salasanoja tai yksityisiä avaimia.</p>
+<h2>Maksullinen lataus</h2>
+<p>Maksat latauksesta kerran <a href="https://policies.google.com/privacy?hl=fi">Google Play</a> -kaupassa. Kaikki ominaisuudet toimivat ilman sovellukseen kirjautumista tai lisäostoja. Kauppa käsittelee maksut, ostohistorian ja hyvitykset. Zeus ei saa korttitietoja tai maksusalasanoja.</p>
+<h2>Tietojen jakaminen</h2>
+<p>Valitut palvelimet ja tallennuspaikat vastaanottavat lähettämäsi sisällön. Zeus ei lähetä palvelinsisältöä, komentoja, salasanoja tai yksityisiä avaimia automaattisesti palautepalveluun eikä käytä niitä mainontaan tai sovellusten väliseen seurantaan.</p>
+<h2>Nimetön palaute</h2>
+<p>Kun lähetät palautetta ensimmäisen kerran, Zeus luo tälle asennukselle satunnaisen tunnisteen ja tallentaa sen laitteelle. Tunniste antaa HTTPS-yhteydellä pääsyn keskusteluihin, vastauksiin ja lukukuittauksiin Zeus-palvelussa osoitteessa recarp.site. Se ei liity laitetunnukseen eikä kaupan tiliin. Sovelluksen tai sen tietojen poistaminen estää pääsyn historiaan. Palvelinkopio säilyy.</p>
+<p>Luonnokset pysyvät laitteella. Lähettäessäsi viestin jaat tekstin, enintään kaksi valitsemaasi kuvaa, luokan, sovelluksen kielen ja pyyntötunnuksen. Palvelu rajoittaa pyyntötiheyttä tilapäisesti salaisella avaimella lasketun IP-osoitteen tiivisteen avulla tallentamatta itse osoitetta. Viestit ja liitteet säilytetään vain ongelman selvittämisen, historian näyttämisen tai lain edellyttämän ajan.</p>
+<h2>Käyttöoikeudet ja taustatoiminnot</h2>
+<p>Verkkoa ja sen tilaa käytetään yhteyksiin, niiden palauttamiseen ja palautteeseen. Järjestelmä antaa pääsyn vain valittuihin tiedostoihin, kansioihin tai kuviin. Sovelluslukko saa vain laitteen tai biometrisen todennuksen tuloksen. Käyttöön otettu seuranta ja widgetit voivat tehdä taustamittauksia SSH:n kautta. Resurssihälytykset voivat näyttää ilmoituksia ja jatkua uudelleenkäynnistyksen jälkeen.</p>
+<h2>Säilytys ja oikeutesi</h2>
+<p>Voit poistaa paikallisia tietoja Zeuksessa tai Androidin asetuksissa ja perua suostumuksen asetusten tietosuojakäytännöstä. Ennen suostumusta ja sen perumisen jälkeen yhteydet, taustamittaukset, widgetien lukemat ja palaute keskeytetään. Paikalliset tiedot säilyvät.</p>
+<p>Voit sähköpostitse pyytää tietojen tarkastamista, oikaisua, kopiota tai poistoa tai tehdä valituksen. Voit liittää palautteen tunnisteen. Vastaamme 15 työpäivän kuluessa. Ilmoitamme muutosten voimaantulopäivän ja pyydämme uutta suostumusta olennaisiin muutoksiin. Alle 14-vuotiaan huoltajan on luettava ja hyväksyttävä käytäntö ennen henkilötietoja käsittelevien toimintojen käyttöä.</p>
+<aside id="delete-fi"><a href="mailto:recarp@163.com?subject=Pyyd%C3%A4%20Zeus-palautteen%20ja%20liitteiden%20poistamista">Pyydä Zeus-palautteen ja liitteiden poistamista</a></aside>
+</article>
+<hr>
+<article id="fr" lang="fr">
+<h1>Politique de confidentialité de Zeus pour Android</h1>
+<p>La version 2 s’applique dès sa publication à Zeus pour Android (com.ssh.an.zeus) et à ses widgets. Gao Yang (HitPolar) est responsable du traitement. Écrivez à <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Connexions et stockage local</h2>
+<p>Zeus utilise SSH et SFTP pour vous authentifier auprès des serveurs et des hôtes de rebond choisis et pour transférer commandes et fichiers. Vous pouvez enregistrer localement les profils, identifiants, files de transfert, historiques de surveillance, extraits de commandes et sessions de terminal. Android Keystore protège les mots de passe SSH, les clés privées et les phrases secrètes. Les sauvegardes manuelles à l’emplacement choisi excluent les mots de passe SSH et les clés privées.</p>
+<h2>Téléchargement payant</h2>
+<p>Vous payez une seule fois pour télécharger Zeus sur <a href="https://policies.google.com/privacy?hl=fr">Google Play</a>. Toutes les fonctions sont accessibles sans connexion à Zeus ni achat supplémentaire. La boutique gère les paiements, l’historique des achats et les remboursements. Zeus ne reçoit ni données bancaires ni mots de passe de paiement.</p>
+<h2>Partage de données</h2>
+<p>Les serveurs et destinations choisis reçoivent ce que vous envoyez. Zeus ne transmet pas automatiquement le contenu des serveurs, les commandes, les mots de passe ou les clés privées au service de commentaires et ne les utilise ni à des fins publicitaires ni pour le suivi entre applications.</p>
+<h2>Commentaires anonymes</h2>
+<p>Au premier envoi, Zeus crée et conserve sur l’appareil un identifiant aléatoire propre à cette installation. Il permet de consulter via HTTPS les échanges, réponses et accusés de lecture sur le service Zeus de recarp.site. Il est indépendant de l’identifiant de l’appareil et du compte de la boutique. Désinstaller Zeus ou effacer ses données vous fait perdre l’accès à l’historique sans supprimer la copie sur le serveur.</p>
+<p>Les brouillons restent sur l’appareil. L’envoi transmet le texte, deux images choisies au maximum, la catégorie, la langue de l’application et un identifiant de requête. Pour limiter temporairement la fréquence des requêtes, le service utilise une empreinte de l’adresse IP calculée avec une clé secrète, sans enregistrer l’adresse. Il conserve messages et pièces jointes le temps nécessaire au traitement, à la consultation de l’historique ou aux obligations légales.</p>
+<h2>Autorisations et activité en arrière-plan</h2>
+<p>Le réseau et son état servent aux connexions, à la reconnexion et aux commentaires. Le sélecteur système limite l’accès aux fichiers, dossiers ou photos choisis. Le verrouillage de l’application ne reçoit que le résultat de l’authentification biométrique ou de l’appareil. La surveillance et les widgets activés peuvent effectuer des relevés SSH en arrière-plan. Les alertes de ressources peuvent afficher des notifications et reprendre après redémarrage.</p>
+<h2>Conservation et droits</h2>
+<p>Supprimez les données locales dans Zeus ou les paramètres Android. Dans les réglages, ouvrez la politique de confidentialité pour retirer votre consentement. Avant le consentement et après son retrait, les connexions, les relevés en arrière-plan, l’affichage des mesures et les commentaires sont suspendus. Les données locales sont conservées.</p>
+<p>Écrivez-nous pour consulter, rectifier, copier ou supprimer vos données ou déposer une réclamation. Vous pouvez indiquer le numéro du commentaire. Nous répondons sous 15 jours ouvrés. Nous précisons la date d’effet des mises à jour et sollicitons à nouveau votre consentement en cas de changement important. Avant 14 ans, le représentant légal doit lire et accepter cette politique avant toute utilisation de fonctions traitant des données personnelles.</p>
+<aside id="delete-fr"><a href="mailto:recarp@163.com?subject=Demander%20la%20suppression%20des%20commentaires%20et%20pi%C3%A8ces%20jointes%20de%20Zeus">Demander la suppression des commentaires et pièces jointes de Zeus</a></aside>
+</article>
+<hr>
+<article id="hu" lang="hu">
+<h1>A Zeus androidos alkalmazás adatvédelmi tájékoztatója</h1>
+<p>A 2. változat a közzétételtől érvényes a Zeus Android-alkalmazásra (com.ssh.an.zeus) és a kezdőképernyő moduljaira. Az adatkezelő Gao Yang (HitPolar). Elérhetősége <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Kapcsolatok és helyi tárolás</h2>
+<p>A Zeus SSH és SFTP segítségével hitelesít a kiválasztott szervereken és köztes gépeken, valamint parancsokat és fájlokat továbbít. A profilokat, hitelesítő adatokat, átviteli sorokat, mérési előzményeket és parancsrészleteket helyben tárolhatod, a terminálmunkameneteket rögzítheted. Az SSH-jelszavakat, privát kulcsokat és jelmondatokat az Android Keystore védi. A választott helyre mentett kézi biztonsági másolatokból kimaradnak az SSH-jelszavak és a privát kulcsok.</p>
+<h2>Fizetős letöltés</h2>
+<p>A <a href="https://policies.google.com/privacy?hl=hu">Google Play</a> áruházban egyszer fizetsz a letöltésért. Minden funkció elérhető alkalmazáson belüli bejelentkezés vagy további vásárlás nélkül. A fizetést, vásárlási előzményeket és visszatérítéseket az áruház kezeli. A Zeus nem kap kártyaadatokat vagy fizetési jelszavakat.</p>
+<h2>Adatmegosztás</h2>
+<p>A választott szerverekre és célhelyekre az általad küldött tartalom kerül. A Zeus nem továbbít automatikusan szervertartalmat, parancsokat, jelszavakat vagy privát kulcsokat a visszajelzési szolgáltatásnak, és nem használja ezeket reklámhoz vagy alkalmazások közötti követéshez.</p>
+<h2>Névtelen visszajelzés</h2>
+<p>Az első visszajelzés elküldésekor a Zeus helyben létrehoz és tárol egy véletlenszerű hozzáférési kulcsot ehhez a telepítéshez. Ezzel HTTPS-en keresztül érhetők el a beszélgetések, válaszok és olvasási visszajelzések a recarp.site Zeus szolgáltatásában. A kulcs független az eszközazonosítótól és az áruházi fióktól. Az alkalmazás vagy adatainak törlésével elveszíted a hozzáférést az előzményekhez, a szerverpéldány azonban megmarad.</p>
+<p>A piszkozatok a készüléken maradnak. Küldéskor a szolgáltatás megkapja a szöveget, legfeljebb két kiválasztott képet, a kategóriát, az alkalmazás nyelvét és a kérés azonosítóját. A kérések gyakoriságát átmenetileg az IP-cím titkos kulccsal képzett lenyomata alapján korlátozza, magát a címet nem tárolja. Az üzeneteket és mellékleteket a probléma megoldásához, az előzményekhez vagy a jogszabályok szerint szükséges ideig őrzi meg.</p>
+<h2>Engedélyek és háttérműködés</h2>
+<p>A hálózat és állapota a csatlakozást, újracsatlakozást és visszajelzést segíti. A rendszer csak a kiválasztott fájlokhoz, mappákhoz és képekhez ad hozzáférést. Az alkalmazászár csak az eszközös vagy biometrikus hitelesítés eredményét kapja meg. Az engedélyezett megfigyelés és modulok SSH-n át a háttérben mérhetnek. Az erőforrásriasztások értesítést küldhetnek és újraindítás után folytatódhatnak.</p>
+<h2>Adatmegőrzés és jogaid</h2>
+<p>A helyi adatok a Zeusban vagy az Android beállításaiban törölhetők. Hozzájárulásodat a beállítások adatvédelmi tájékoztatójában vonhatod vissza. A hozzájárulás előtt és visszavonása után a kapcsolatok, háttérmérések, modulértékek és visszajelzések szünetelnek. A helyi adatok megmaradnak.</p>
+<p>E-mailben kérhetsz hozzáférést, helyesbítést, másolatot vagy törlést, illetve panaszt tehetsz. Megadhatod a visszajelzés számát. 15 munkanapon belül válaszolunk. A változások hatálybalépését feltüntetjük, lényeges módosításkor újra hozzájárulást kérünk. 14 év alatt a törvényes képviselőnek el kell olvasnia és el kell fogadnia a tájékoztatót a személyes adatokat kezelő funkciók használata előtt.</p>
+<aside id="delete-hu"><a href="mailto:recarp@163.com?subject=Zeus-visszajelz%C3%A9s%20%C3%A9s%20mell%C3%A9kletek%20t%C3%B6rl%C3%A9s%C3%A9nek%20k%C3%A9r%C3%A9se">Zeus-visszajelzés és mellékletek törlésének kérése</a></aside>
+</article>
+<hr>
+<article id="id" lang="id">
+<h1>Kebijakan privasi Zeus untuk Android</h1>
+<p>Versi 2 berlaku sejak diterbitkan untuk Zeus di Android (com.ssh.an.zeus) beserta widget layar utama. Pengendali data adalah Gao Yang (HitPolar). Hubungi <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Koneksi dan penyimpanan lokal</h2>
+<p>Zeus menggunakan SSH dan SFTP untuk autentikasi pada server dan host perantara pilihan Anda serta mengirim perintah dan berkas. Anda dapat menyimpan profil, kredensial, antrean transfer, riwayat pemantauan dan cuplikan perintah secara lokal serta merekam sesi terminal. Android Keystore melindungi kata sandi SSH, kunci privat dan frasa sandi. Cadangan manual di lokasi pilihan Anda tidak menyertakan kata sandi SSH atau kunci privat.</p>
+<h2>Unduhan berbayar</h2>
+<p>Anda membayar sekali untuk mengunduh Zeus dari <a href="https://policies.google.com/privacy?hl=id">Google Play</a>. Semua fitur tersedia tanpa masuk ke aplikasi atau melakukan pembelian tambahan. Toko mengelola pembayaran, riwayat pembelian dan pengembalian dana. Zeus tidak menerima data kartu atau kata sandi pembayaran.</p>
+<h2>Berbagi data</h2>
+<p>Server dan tujuan yang dipilih menerima konten yang Anda kirim. Zeus tidak otomatis mengirim konten server, perintah, kata sandi atau kunci privat ke layanan masukan dan tidak memakainya untuk iklan atau pelacakan lintas aplikasi.</p>
+<h2>Masukan anonim</h2>
+<p>Saat Anda pertama kali mengirim masukan, Zeus membuat kredensial acak khusus untuk instalasi ini dan menyimpannya di perangkat. Kredensial tersebut digunakan melalui HTTPS untuk mengakses percakapan, balasan dan status baca pada layanan Zeus di recarp.site. Kredensial ini terpisah dari ID perangkat dan akun toko. Jika aplikasi atau datanya dihapus, akses ke riwayat hilang tetapi salinan di server tetap ada.</p>
+<p>Draf tetap di perangkat. Saat dikirim, layanan menerima teks, hingga dua gambar pilihan, kategori, bahasa aplikasi dan ID permintaan. Untuk membatasi frekuensi permintaan sementara, layanan menggunakan sidik digital alamat IP yang dibuat dengan kunci rahasia tanpa menyimpan alamat aslinya. Pesan dan lampiran disimpan selama diperlukan untuk menangani masalah, menampilkan riwayat atau memenuhi ketentuan hukum.</p>
+<h2>Izin dan aktivitas latar belakang</h2>
+<p>Akses dan status jaringan digunakan untuk koneksi, penyambungan ulang dan masukan. Pemilih sistem hanya memberi akses ke berkas, folder dan foto pilihan. Kunci aplikasi hanya menerima hasil autentikasi perangkat atau biometrik. Pemantauan dan widget yang aktif dapat mengambil sampel lewat SSH di latar belakang. Peringatan sumber daya dapat mengirim notifikasi dan dilanjutkan setelah perangkat dimulai ulang.</p>
+<h2>Penyimpanan dan hak Anda</h2>
+<p>Hapus data lokal di Zeus atau setelan Android. Untuk menarik persetujuan, buka Kebijakan Privasi di pengaturan. Sebelum persetujuan dan setelah penarikan, koneksi, pengambilan sampel di latar belakang, tampilan data widget dan masukan dihentikan sementara. Data lokal tetap tersimpan.</p>
+<p>Kirim email untuk meminta akses, koreksi, salinan atau penghapusan data, atau menyampaikan keluhan. Anda dapat menyertakan nomor masukan. Kami menjawab dalam 15 hari kerja. Kami mencantumkan tanggal berlaku pembaruan dan meminta persetujuan baru untuk perubahan penting. Wali harus membaca dan menyetujui kebijakan ini sebelum anak di bawah 14 tahun menggunakan fitur yang memproses data pribadi.</p>
+<aside id="delete-id"><a href="mailto:recarp@163.com?subject=Minta%20penghapusan%20masukan%20dan%20lampiran%20Zeus">Minta penghapusan masukan dan lampiran Zeus</a></aside>
+</article>
+<hr>
+<article id="it" lang="it">
+<h1>Informativa sulla privacy di Zeus per Android</h1>
+<p>La versione 2 si applica dalla pubblicazione a Zeus per Android (com.ssh.an.zeus) e ai suoi widget. Il titolare del trattamento è Gao Yang (HitPolar). Puoi scrivere a <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Connessioni e archiviazione locale</h2>
+<p>Zeus usa SSH e SFTP per autenticarti sui server e sugli host intermedi scelti e per trasferire comandi e file. Puoi salvare localmente profili, credenziali, code di trasferimento, cronologia del monitoraggio e frammenti di comandi e registrare sessioni del terminale. Android Keystore protegge password SSH, chiavi private e passphrase. I backup manuali nella posizione scelta escludono password SSH e chiavi private.</p>
+<h2>Download a pagamento</h2>
+<p>Paghi una volta per scaricare Zeus da <a href="https://policies.google.com/privacy?hl=it">Google Play</a>. Tutte le funzioni sono disponibili senza accedere a un account nell’app né effettuare altri acquisti. Lo store gestisce pagamenti, cronologia degli acquisti e rimborsi. Zeus non riceve dati della carta o password di pagamento.</p>
+<h2>Condivisione dei dati</h2>
+<p>I server e le destinazioni scelti ricevono ciò che invii. Zeus non inoltra automaticamente contenuti dei server, comandi, password o chiavi private al servizio di feedback e non li usa per pubblicità o tracciamento tra app.</p>
+<h2>Feedback anonimo</h2>
+<p>Al primo invio di feedback, Zeus genera e salva sul dispositivo una credenziale casuale per questa installazione. Consente di consultare conversazioni, risposte e conferme di lettura tramite HTTPS sul servizio Zeus di recarp.site. È indipendente dall’ID del dispositivo e dall’account dello store. Disinstallare l’app o cancellarne i dati impedisce di accedere alla cronologia senza eliminare la copia sul server.</p>
+<p>Le bozze restano sul dispositivo. All’invio il servizio riceve testo, fino a due immagini scelte, categoria, lingua dell’app e ID richiesta. Per limitare temporaneamente le richieste usa un’impronta dell’indirizzo IP calcolata con una chiave segreta, senza memorizzare l’indirizzo. Conserva messaggi e allegati per il tempo necessario a risolvere i problemi, mostrare la cronologia o adempiere agli obblighi di legge.</p>
+<h2>Autorizzazioni e attività in background</h2>
+<p>La rete e il suo stato servono per connessioni, riconnessione e feedback. Il selettore di sistema consente l’accesso solo a file, cartelle e foto selezionati. Il blocco dell’app riceve solo l’esito dell’autenticazione biometrica o del dispositivo. Monitoraggio e widget attivi possono rilevare dati in background tramite SSH. Gli avvisi sulle risorse possono inviare notifiche e riprendere dopo il riavvio.</p>
+<h2>Conservazione e diritti</h2>
+<p>Puoi cancellare i dati locali da Zeus o dalle impostazioni Android. Apri l’informativa sulla privacy nelle impostazioni per revocare il consenso. Prima del consenso e dopo la revoca si sospendono connessioni, rilevamenti in background, letture dei widget e feedback. I dati locali restano salvati.</p>
+<p>Scrivici per accedere ai dati, correggerli, copiarli, eliminarli o presentare un reclamo. Puoi indicare il numero del feedback. Rispondiamo entro 15 giorni lavorativi. Indicheremo la data di efficacia degli aggiornamenti e chiederemo nuovamente il consenso per modifiche sostanziali. Per i minori di 14 anni il tutore deve leggere e accettare l’informativa prima dell’uso di funzioni che trattano dati personali.</p>
+<aside id="delete-it"><a href="mailto:recarp@163.com?subject=Richiedi%20la%20cancellazione%20di%20feedback%20e%20allegati%20di%20Zeus">Richiedi la cancellazione di feedback e allegati di Zeus</a></aside>
+</article>
+<hr>
+<article id="ja" lang="ja">
+<h1>Zeus Android 版プライバシーポリシー</h1>
+<p>第 2 版は公開日から Android 版 Zeus（com.ssh.an.zeus）とホーム画面のウィジェットに適用されます。個人情報の管理者は Gao Yang（HitPolar）、連絡先は <a href="mailto:recarp@163.com">recarp@163.com</a> です。</p>
+<h2>接続と端末内の保存</h2>
+<p>Zeus は SSH と SFTP を使って、指定されたサーバーや踏み台ホストで認証し、指示に応じてコマンドやファイルを転送します。サーバー設定、認証情報、転送キュー、監視履歴、コマンドの断片を端末内に保存したり、端末セッションを記録したりできます。SSH パスワード、秘密鍵、パスフレーズは Android Keystore で保護します。指定した場所に手動で書き出すバックアップに SSH パスワードと秘密鍵は含まれません。</p>
+<h2>有料ダウンロード</h2>
+<p><a href="https://policies.google.com/privacy?hl=ja">Google Play</a> でダウンロード時に一度お支払いいただくと、アプリへのログインや追加購入なしで全機能を利用できます。支払い、購入履歴、払い戻しはストアが管理します。Zeus はカード情報や決済用パスワードを受け取りません。</p>
+<h2>データの共有</h2>
+<p>選択したサーバーや保存先には、送信した内容が届きます。サーバーの内容、コマンド、パスワード、秘密鍵をフィードバックサービスに自動送信したり、広告やアプリをまたぐ追跡に利用したりすることはありません。</p>
+<h2>匿名のフィードバック</h2>
+<p>初めてフィードバックを送信すると、Zeus は今回のインストール専用の認証情報をランダムに生成し、端末内に保存します。端末 ID やストアアカウントとは無関係で、recarp.site の Zeus 専用サービスに HTTPS で接続し、過去のやり取り、返信、既読状況を確認するために使います。アンインストールやアプリデータの消去で履歴にアクセスできなくなりますが、サーバーの記録は自動では削除されません。</p>
+<p>下書きは端末内に残ります。送信すると、本文、選択した画像（最大 2 枚）、カテゴリ、アプリの言語、リクエスト ID がサービスに届きます。短時間の連続リクエストを制限するため、秘密鍵を使って IP アドレスから算出したハッシュ値を使用し、アドレス自体は保存しません。メッセージや添付ファイルは問題解決と履歴表示に必要な期間、または法令で定められた期間に限り保存します。</p>
+<h2>権限とバックグラウンド動作</h2>
+<p>ネットワークと接続状態をサーバー接続、再接続、フィードバックに使用します。システムの選択画面で選んだファイル、フォルダ、写真だけにアクセスします。アプリロックでは端末認証や生体認証の結果のみを受け取ります。監視やウィジェットを有効にすると、バックグラウンドで SSH を通じて測定できます。リソースの警告には通知を使用し、端末の再起動後も再開できます。</p>
+<h2>保存期間とお客様の権利</h2>
+<p>端末内のデータは Zeus または Android の設定で削除できます。同意を撤回するには設定の「プライバシー ポリシー」を開きます。同意前と撤回後は接続、バックグラウンド測定、ウィジェットの数値表示、フィードバックが停止し、保存済みのデータは端末内に残ります。</p>
+<p>情報の開示、訂正、コピー、削除のご請求や苦情は上記メールアドレスで受け付けます。フィードバック番号を添えることもできます。15 営業日以内に回答します。改定時には適用日を明示し、重要な変更については改めて同意を求めます。14 歳未満の方が個人情報を扱う機能を使う際は、事前に保護者が本方針を読み、同意してください。</p>
+<aside id="delete-ja"><a href="mailto:recarp@163.com?subject=Zeus%20%E3%81%AE%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E3%83%90%E3%83%83%E3%82%AF%E3%81%A8%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E5%89%8A%E9%99%A4%E3%82%92%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B">Zeus のフィードバックと添付ファイルの削除を依頼する</a></aside>
+</article>
+<hr>
+<article id="ko" lang="ko">
+<h1>Zeus Android 개인정보 처리방침</h1>
+<p>제2판은 게시일부터 Android용 Zeus(com.ssh.an.zeus)와 홈 화면 위젯에 적용됩니다. 개인정보 처리자는 Gao Yang(HitPolar)이며 연락처는 <a href="mailto:recarp@163.com">recarp@163.com</a>입니다.</p>
+<h2>연결 및 기기 내 저장</h2>
+<p>Zeus는 SSH와 SFTP로 사용자가 지정한 서버와 점프 호스트에서 인증하고 명령 및 파일을 전송합니다. 서버 프로필, 인증 정보, 전송 대기열, 모니터링 기록, 명령 조각을 기기에 저장하거나 터미널 세션을 기록할 수 있습니다. Android Keystore가 SSH 비밀번호, 개인 키 및 암호 문구를 보호합니다. 지정한 위치에 수동으로 내보낸 백업에는 SSH 비밀번호나 개인 키가 포함되지 않습니다.</p>
+<h2>유료 다운로드</h2>
+<p><a href="https://policies.google.com/privacy?hl=ko">Google Play</a>에서 다운로드할 때 한 번 결제하면 앱에 로그인하거나 추가로 구매할 필요 없이 모든 기능을 사용할 수 있습니다. 결제, 구매 내역 및 환불은 스토어가 관리합니다. Zeus는 카드 정보나 결제 비밀번호를 받지 않습니다.</p>
+<h2>데이터 공유</h2>
+<p>선택한 서버와 파일 대상에는 전송한 내용이 전달됩니다. Zeus는 서버 내용, 명령, 비밀번호나 개인 키를 의견 서비스로 자동 전송하지 않으며 광고 또는 앱 간 추적에 사용하지 않습니다.</p>
+<h2>익명 의견 보내기</h2>
+<p>처음 의견을 보낼 때 Zeus는 이번 설치에만 쓰이는 무작위 인증 정보를 생성해 기기에 저장합니다. 기기 ID 및 스토어 계정과 무관하며 HTTPS를 통해 recarp.site의 Zeus 전용 서비스에서 대화 내역, 답변 및 읽음 상태를 확인하는 데 사용합니다. 앱을 삭제하거나 앱 데이터를 지우면 이전 대화에 접근할 수 없지만 서버 기록은 자동 삭제되지 않습니다.</p>
+<p>초안은 기기에 남습니다. 전송 시 서비스가 본문, 선택한 이미지 최대 2장, 분류, 앱 언어 및 요청 ID를 받습니다. 단기간에 요청이 몰리는 것을 막기 위해 비밀 키로 계산한 IP 주소 해시를 사용하며 IP 주소 자체는 저장하지 않습니다. 메시지와 첨부 파일은 문제 해결과 대화 기록 제공에 필요하거나 법령이 정한 기간만 보관합니다.</p>
+<h2>권한 및 백그라운드 활동</h2>
+<p>네트워크 및 연결 상태는 서버 연결, 재연결 및 의견 전송에 사용됩니다. 시스템 선택기에서 선택한 파일, 폴더, 사진에만 접근합니다. 앱 잠금에는 기기 또는 생체 인증 결과만 전달됩니다. 모니터링과 위젯을 켜면 백그라운드에서 SSH로 측정할 수 있습니다. 리소스 경고는 알림을 표시하고 재부팅 후 재개될 수 있습니다.</p>
+<h2>보관 기간과 이용자 권리</h2>
+<p>기기에 저장된 정보는 Zeus 또는 Android 설정에서 삭제할 수 있습니다. 설정의 개인정보처리방침에서 동의를 철회할 수 있습니다. 동의 전과 철회 후에는 연결, 백그라운드 측정, 위젯 수치 표시와 의견 기능이 중지되며 기기의 데이터는 유지됩니다.</p>
+<p>열람, 정정, 복사, 삭제 요청이나 불만은 위 이메일로 보내 주세요. 의견 번호를 첨부할 수 있습니다. 영업일 기준 15일 이내에 답변합니다. 변경 시 시행일을 알리고 중요한 변경에는 다시 동의를 받습니다. 만 14세 미만 이용자가 개인정보를 처리하는 기능을 사용하기 전에 보호자가 이 방침을 읽고 동의해야 합니다.</p>
+<aside id="delete-ko"><a href="mailto:recarp@163.com?subject=Zeus%20%EC%9D%98%EA%B2%AC%20%EB%B0%8F%20%EC%B2%A8%EB%B6%80%20%ED%8C%8C%EC%9D%BC%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">Zeus 의견 및 첨부 파일 삭제 요청</a></aside>
+</article>
+<hr>
+<article id="ms" lang="ms">
+<h1>Dasar privasi Zeus untuk Android</h1>
+<p>Versi 2 berkuat kuasa pada tarikh penerbitan untuk Zeus bagi Android (com.ssh.an.zeus) dan widget skrin utamanya. Pengawal data ialah Gao Yang (HitPolar). Hubungi <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Sambungan dan storan setempat</h2>
+<p>Zeus menggunakan SSH dan SFTP untuk pengesahan pada pelayan dan hos perantara pilihan anda serta pemindahan arahan dan fail. Anda boleh menyimpan profil, maklumat pengesahan, baris gilir pemindahan, sejarah pemantauan dan cebisan arahan pada peranti serta merakam sesi terminal. Android Keystore melindungi kata laluan SSH, kunci peribadi dan frasa laluan. Sandaran manual di lokasi pilihan anda tidak menyertakan kata laluan SSH atau kunci peribadi.</p>
+<h2>Muat turun berbayar</h2>
+<p>Bayar sekali untuk memuat turun Zeus daripada <a href="https://policies.google.com/privacy?hl=ms">Google Play</a>. Semua ciri tersedia tanpa log masuk ke aplikasi atau pembelian tambahan. Gedung mengurus bayaran, sejarah pembelian dan bayaran balik. Zeus tidak menerima butiran kad atau kata laluan pembayaran.</p>
+<h2>Perkongsian data</h2>
+<p>Pelayan dan destinasi yang dipilih menerima kandungan yang anda hantar. Zeus tidak menghantar kandungan pelayan, arahan, kata laluan atau kunci peribadi secara automatik kepada perkhidmatan maklum balas dan tidak menggunakannya untuk iklan atau penjejakan merentas aplikasi.</p>
+<h2>Maklum balas tanpa nama</h2>
+<p>Apabila anda mula-mula menghantar maklum balas, Zeus menjana dan menyimpan kelayakan rawak bagi pemasangan ini pada peranti. Kelayakan ini membolehkan akses melalui HTTPS kepada perbualan, balasan dan status bacaan di perkhidmatan Zeus pada recarp.site. Ia tidak dikaitkan dengan ID peranti atau akaun gedung. Menyahpasang aplikasi atau memadam datanya menghilangkan akses kepada sejarah tetapi tidak memadam salinan pelayan.</p>
+<p>Draf disimpan pada peranti. Apabila dihantar, perkhidmatan menerima teks, sehingga dua imej pilihan, kategori, bahasa aplikasi dan ID permintaan. Untuk mengehadkan kadar permintaan buat sementara waktu, perkhidmatan menggunakan nilai cincang alamat IP yang dijana dengan kunci rahsia tanpa menyimpan alamat asal. Mesej dan lampiran disimpan selama diperlukan bagi penyelesaian masalah, paparan sejarah atau pematuhan undang-undang.</p>
+<h2>Kebenaran dan aktiviti latar belakang</h2>
+<p>Rangkaian dan statusnya digunakan untuk sambungan, penyambungan semula dan maklum balas. Pemilih sistem hanya memberikan akses kepada fail, folder atau foto terpilih. Kunci aplikasi hanya menerima hasil pengesahan peranti atau biometrik. Pemantauan dan widget yang diaktifkan boleh mengambil bacaan latar belakang melalui SSH. Amaran sumber boleh menggunakan pemberitahuan dan disambung selepas peranti dimulakan semula.</p>
+<h2>Tempoh simpanan dan hak anda</h2>
+<p>Padam data setempat dalam Zeus atau tetapan Android. Tarik balik persetujuan di bawah Dasar Privasi dalam tetapan. Sebelum persetujuan dan selepas penarikan balik, sambungan, bacaan latar belakang, paparan widget dan maklum balas dijeda. Data setempat dikekalkan.</p>
+<p>E-mel kami untuk meminta akses, pembetulan, salinan atau pemadaman data atau membuat aduan. Anda boleh menyertakan nombor maklum balas. Kami menjawab dalam 15 hari bekerja. Tarikh kuat kuasa perubahan akan dinyatakan dan persetujuan baharu diminta bagi perubahan penting. Penjaga mesti membaca dan menerima dasar ini sebelum pengguna bawah 14 tahun menggunakan ciri yang memproses data peribadi.</p>
+<aside id="delete-ms"><a href="mailto:recarp@163.com?subject=Minta%20pemadaman%20maklum%20balas%20dan%20lampiran%20Zeus">Minta pemadaman maklum balas dan lampiran Zeus</a></aside>
+</article>
+<hr>
+<article id="nb" lang="nb">
+<h1>Personvernerklæring for Zeus for Android</h1>
+<p>Versjon 2 gjelder fra publisering for Zeus for Android (com.ssh.an.zeus) og tilhørende moduler på startskjermen. Gao Yang (HitPolar) er behandlingsansvarlig. Skriv til <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Tilkoblinger og lokal lagring</h2>
+<p>Zeus bruker SSH og SFTP for autentisering på valgte servere og mellomverter og for overføring av kommandoer og filer. Du kan lagre profiler, påloggingsinformasjon, overføringskøer, målehistorikk og kommandoutdrag lokalt og ta opp terminaløkter. Android Keystore beskytter SSH-passord, private nøkler og passfraser. Manuelle sikkerhetskopier på valgt sted utelater SSH-passord og private nøkler.</p>
+<h2>Betalt nedlasting</h2>
+<p>Du betaler én gang for å laste ned Zeus fra <a href="https://policies.google.com/privacy?hl=no">Google Play</a>. Alle funksjoner er tilgjengelige uten innlogging i appen eller flere kjøp. Butikken håndterer betalinger, kjøpshistorikk og refusjoner. Zeus mottar verken kortopplysninger eller betalingspassord.</p>
+<h2>Deling av data</h2>
+<p>Valgte servere og lagringssteder mottar det du sender. Zeus sender ikke automatisk serverinnhold, kommandoer, passord eller private nøkler til tilbakemeldingstjenesten og bruker dem ikke til reklame eller sporing på tvers av apper.</p>
+<h2>Anonyme tilbakemeldinger</h2>
+<p>Første gang du sender en tilbakemelding, lager og lagrer Zeus en tilfeldig tilgangsnøkkel for denne installasjonen på enheten. Den gir tilgang til samtaler, svar og lesestatus via HTTPS hos Zeus-tjenesten på recarp.site. Den er uavhengig av enhets-ID og butikkonto. Avinstallasjon eller sletting av appdata fjerner tilgangen til historikken uten å slette serverkopien.</p>
+<p>Utkast blir på enheten. Ved sending mottar tjenesten tekst, opptil to valgte bilder, kategori, appspråk og forespørsels-ID. For å begrense antall forespørsler i korte perioder bruker tjenesten et avtrykk av IP-adressen beregnet med en hemmelig nøkkel. Selve adressen lagres ikke. Meldinger og vedlegg oppbevares så lenge det trengs for behandling, historikk eller lovpålagte krav.</p>
+<h2>Tillatelser og bakgrunnsaktivitet</h2>
+<p>Nettverket og nettverksstatusen brukes til tilkobling, gjenoppretting og tilbakemeldinger. Systemet gir bare tilgang til valgte filer, mapper og bilder. Applåsen mottar bare resultatet av enhetsautentisering eller biometrisk kontroll. Aktivert overvåking og moduler kan måle i bakgrunnen via SSH. Ressursvarsler kan vise meldinger og fortsette etter omstart.</p>
+<h2>Lagringstid og rettigheter</h2>
+<p>Slett lokale data i Zeus eller Android-innstillingene. Trekk samtykket tilbake under Personvernerklæring i innstillingene. Før samtykke og etter tilbaketrekking settes tilkoblinger, bakgrunnsmålinger, modulvisninger og tilbakemeldinger på pause. Lokale data beholdes.</p>
+<p>Send e-post for å be om innsyn, retting, kopi eller sletting eller for å klage. Du kan oppgi tilbakemeldingsnummeret. Vi svarer innen 15 arbeidsdager. Vi oppgir når endringer trer i kraft og ber om nytt samtykke ved vesentlige endringer. For barn under 14 år må en foresatt lese og godta erklæringen før bruk av funksjoner som behandler personopplysninger.</p>
+<aside id="delete-nb"><a href="mailto:recarp@163.com?subject=Be%20om%20sletting%20av%20tilbakemeldinger%20og%20vedlegg%20i%20Zeus">Be om sletting av tilbakemeldinger og vedlegg i Zeus</a></aside>
+</article>
+<hr>
+<article id="nl" lang="nl">
+<h1>Privacybeleid van Zeus voor Android</h1>
+<p>Versie 2 geldt vanaf publicatie voor Zeus voor Android (com.ssh.an.zeus) en de bijbehorende widgets. Gao Yang (HitPolar) is de verwerkingsverantwoordelijke. Je kunt mailen naar <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Verbindingen en lokale opslag</h2>
+<p>Zeus gebruikt SSH en SFTP voor aanmelding bij de gekozen servers en tussenhosts en voor de overdracht van opdrachten en bestanden. Je kunt profielen, aanmeldgegevens, wachtrijen, meetgeschiedenis en opdrachtfragmenten lokaal opslaan en terminalsessies opnemen. Android Keystore beschermt SSH-wachtwoorden, privésleutels en wachtwoordzinnen. Handmatige back-ups op de gekozen locatie bevatten geen SSH-wachtwoorden of privésleutels.</p>
+<h2>Betaalde download</h2>
+<p>Je betaalt één keer om Zeus te downloaden via <a href="https://policies.google.com/privacy?hl=nl">Google Play</a>. Alle functies zijn beschikbaar zonder aanmelding bij Zeus of extra aankopen. De winkel beheert betalingen, aankoopgeschiedenis en terugbetalingen. Zeus ontvangt geen kaartgegevens of betaalwachtwoorden.</p>
+<h2>Gegevens delen</h2>
+<p>De gekozen servers en bestemmingen ontvangen wat je verstuurt. Zeus stuurt serverinhoud, opdrachten, wachtwoorden of privésleutels niet automatisch naar de feedbackdienst en gebruikt deze gegevens niet voor reclame of tracking tussen apps.</p>
+<h2>Anonieme feedback</h2>
+<p>Bij je eerste feedbackbericht maakt Zeus op je apparaat een willekeurige toegangssleutel aan voor deze installatie. Daarmee kun je via HTTPS gesprekken, antwoorden en leesbevestigingen opvragen bij de Zeus-dienst op recarp.site. De sleutel staat los van je apparaat-ID en winkelaccount. Door Zeus of de appgegevens te verwijderen verlies je toegang tot de geschiedenis. De kopie op de server blijft bewaard.</p>
+<p>Concepten blijven op je apparaat. Bij verzending ontvangt de dienst de tekst, maximaal twee gekozen afbeeldingen, categorie, app-taal en verzoek-ID. Om het aantal verzoeken tijdelijk te beperken gebruikt de dienst een met een geheime sleutel berekende hash van het IP-adres, zonder het adres zelf op te slaan. Berichten en bijlagen blijven bewaard zolang nodig voor de afhandeling, geschiedenis of wettelijke verplichtingen.</p>
+<h2>Machtigingen en achtergrondactiviteit</h2>
+<p>Het netwerk en de netwerkstatus dienen voor verbindingen, herstel en feedback. Het systeem geeft alleen toegang tot geselecteerde bestanden, mappen en foto's. De appvergrendeling ontvangt alleen het resultaat van apparaat- of biometrische verificatie. Ingeschakelde monitoring en widgets kunnen via SSH op de achtergrond meten. Meldingen over systeembronnen kunnen na een herstart worden hervat.</p>
+<h2>Bewaartermijn en je rechten</h2>
+<p>Verwijder lokale gegevens in Zeus of de Android-instellingen. Trek je toestemming in via Privacybeleid in de instellingen. Vóór toestemming en na intrekking pauzeert Zeus verbindingen, achtergrondmetingen, widgetwaarden en feedback. Lokale gegevens blijven bewaard.</p>
+<p>Mail ons voor inzage, correctie, een kopie, verwijdering of een klacht. Je kunt het feedbacknummer vermelden. We reageren binnen 15 werkdagen. We vermelden de ingangsdatum van wijzigingen en vragen opnieuw toestemming bij belangrijke wijzigingen. Voor kinderen onder 14 jaar moet een wettelijke vertegenwoordiger het beleid lezen en accepteren voordat zij functies gebruiken die persoonsgegevens verwerken.</p>
+<aside id="delete-nl"><a href="mailto:recarp@163.com?subject=Verwijdering%20van%20Zeus-feedback%20en%20bijlagen%20aanvragen">Verwijdering van Zeus-feedback en bijlagen aanvragen</a></aside>
+</article>
+<hr>
+<article id="pl" lang="pl">
+<h1>Polityka prywatności aplikacji Zeus na Androida</h1>
+<p>Wersja 2 obowiązuje od publikacji i dotyczy aplikacji Zeus na Androida (com.ssh.an.zeus) oraz jej widżetów. Administratorem danych jest Gao Yang (HitPolar). Napisz na adres <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Połączenia i pamięć lokalna</h2>
+<p>Zeus korzysta z SSH i SFTP do uwierzytelniania na wybranych serwerach i hostach pośredniczących oraz przesyłania poleceń i plików. Możesz zapisywać lokalnie profile, dane logowania, kolejki transferów, historię pomiarów i fragmenty poleceń oraz rejestrować sesje terminala. Android Keystore chroni hasła SSH, klucze prywatne i ich hasła. Ręczne kopie w wybranej lokalizacji nie zawierają haseł SSH ani kluczy prywatnych.</p>
+<h2>Płatne pobieranie</h2>
+<p>Za pobranie aplikacji z <a href="https://policies.google.com/privacy?hl=pl">Google Play</a> płacisz raz. Wszystkie funkcje działają bez logowania do aplikacji i dodatkowych zakupów. Sklep zarządza płatnościami, historią zakupów i zwrotami. Zeus nie otrzymuje danych karty ani haseł do płatności.</p>
+<h2>Udostępnianie danych</h2>
+<p>Wybrane serwery i miejsca docelowe odbierają wysłane treści. Zeus nie wysyła automatycznie zawartości serwerów, poleceń, haseł ani kluczy prywatnych do usługi opinii i nie używa ich do reklam ani śledzenia między aplikacjami.</p>
+<h2>Anonimowe opinie</h2>
+<p>Przy pierwszym wysłaniu opinii Zeus generuje i zapisuje na urządzeniu losowy klucz dostępu dla tej instalacji. Pozwala on przeglądać rozmowy, odpowiedzi i potwierdzenia odczytu przez HTTPS w usłudze Zeus na recarp.site. Klucz jest niezależny od identyfikatora urządzenia i konta w sklepie. Odinstalowanie aplikacji lub wyczyszczenie jej danych powoduje utratę dostępu do historii, ale kopia na serwerze pozostaje.</p>
+<p>Szkice pozostają na urządzeniu. Po wysłaniu usługa otrzymuje tekst, maksymalnie dwa wybrane obrazy, kategorię, język aplikacji i identyfikator żądania. Aby tymczasowo ograniczać liczbę żądań, używa skrótu adresu IP obliczonego z tajnym kluczem bez zapisywania samego adresu. Wiadomości i załączniki przechowuje tak długo, jak wymaga rozwiązanie sprawy, dostęp do historii lub prawo.</p>
+<h2>Uprawnienia i praca w tle</h2>
+<p>Sieć i jej stan służą do nawiązywania i wznawiania połączeń oraz przesyłania opinii. System udostępnia tylko wybrane pliki, foldery lub zdjęcia. Blokada aplikacji otrzymuje wyłącznie wynik uwierzytelniania urządzenia lub biometrycznego. Włączone monitorowanie i widżety mogą prowadzić pomiary w tle przez SSH. Alerty o zasobach mogą wyświetlać powiadomienia i wznawiać działanie po restarcie.</p>
+<h2>Okres przechowywania i Twoje prawa</h2>
+<p>Dane lokalne możesz usunąć w aplikacji lub ustawieniach Androida. Zgodę wycofasz w sekcji Polityka prywatności w ustawieniach. Przed zgodą i po jej wycofaniu połączenia, pomiary w tle, odczyty widżetów i opinie są wstrzymane. Dane lokalne pozostają.</p>
+<p>Napisz do nas, aby uzyskać dostęp do danych, poprawić je, otrzymać kopię, zażądać usunięcia lub złożyć skargę. Możesz podać numer opinii. Odpowiemy w ciągu 15 dni roboczych. Podamy datę wejścia zmian w życie i poprosimy o nową zgodę przy istotnych zmianach. W przypadku osób poniżej 14 lat opiekun musi przeczytać i zaakceptować politykę przed użyciem funkcji przetwarzających dane osobowe.</p>
+<aside id="delete-pl"><a href="mailto:recarp@163.com?subject=Popro%C5%9B%20o%20usuni%C4%99cie%20opinii%20i%20za%C5%82%C4%85cznik%C3%B3w%20z%20Zeus">Poproś o usunięcie opinii i załączników z Zeus</a></aside>
+</article>
+<hr>
+<article id="pt-BR" lang="pt-BR">
+<h1>Política de privacidade do Zeus para Android</h1>
+<p>A versão 2 vale a partir da publicação para o Zeus para Android (com.ssh.an.zeus) e os widgets da tela inicial. O controlador dos dados é Gao Yang (HitPolar). Entre em contato pelo e-mail <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Conexões e armazenamento local</h2>
+<p>O Zeus usa SSH e SFTP para autenticação nos servidores e hosts intermediários escolhidos e para transferir comandos e arquivos. Você pode salvar perfis, credenciais, filas de transferência, histórico de monitoramento e trechos de comandos no dispositivo e gravar sessões do terminal. O Android Keystore protege senhas SSH, chaves privadas e frases secretas. Os backups manuais no local escolhido excluem senhas SSH e chaves privadas.</p>
+<h2>Download pago</h2>
+<p>Você paga uma vez para baixar o Zeus pelo <a href="https://policies.google.com/privacy?hl=pt-BR">Google Play</a>. Todos os recursos ficam disponíveis sem login no app ou compras adicionais. A loja gerencia pagamentos, histórico de compras e reembolsos. O Zeus não recebe dados de cartão nem senhas de pagamento.</p>
+<h2>Compartilhamento de dados</h2>
+<p>Os servidores e destinos escolhidos recebem o conteúdo enviado. O Zeus não envia automaticamente conteúdo de servidores, comandos, senhas ou chaves privadas ao serviço de feedback nem usa esses dados para publicidade ou rastreamento entre apps.</p>
+<h2>Feedback anônimo</h2>
+<p>Ao enviar seu primeiro feedback, o Zeus gera e salva no dispositivo uma credencial aleatória para esta instalação. Ela permite consultar conversas, respostas e confirmações de leitura via HTTPS no serviço do Zeus em recarp.site. A credencial é independente do ID do dispositivo e da conta da loja. Desinstalar o app ou limpar os dados elimina o acesso ao histórico, mas não apaga a cópia no servidor.</p>
+<p>Os rascunhos ficam no dispositivo. Ao enviar uma mensagem, você compartilha o texto, até duas imagens selecionadas, categoria, idioma do app e ID da solicitação. Para limitar temporariamente a frequência de solicitações, o serviço usa um resumo do endereço IP calculado com uma chave secreta, sem salvar o endereço. Mensagens e anexos ficam armazenados pelo tempo necessário para resolver problemas, exibir o histórico ou cumprir obrigações legais.</p>
+<h2>Permissões e atividade em segundo plano</h2>
+<p>A rede e seu estado permitem conectar, reconectar e enviar feedback. O seletor do sistema só dá acesso aos arquivos, pastas ou fotos escolhidos. O bloqueio do app recebe apenas o resultado da autenticação biométrica ou do dispositivo. O monitoramento e os widgets ativados podem coletar medições em segundo plano via SSH. Alertas de recursos podem enviar notificações e voltar a funcionar após a reinicialização.</p>
+<h2>Retenção e seus direitos</h2>
+<p>Exclua dados locais no Zeus ou nas configurações do Android. Nos ajustes, abra a Política de Privacidade para retirar o consentimento. Antes do consentimento e após a retirada, as conexões, medições em segundo plano, leituras dos widgets e o feedback ficam suspensos. Os dados locais são mantidos.</p>
+<p>Envie um e-mail para acessar, corrigir, copiar ou excluir dados ou apresentar uma reclamação. Você pode informar o número do feedback. Respondemos em até 15 dias úteis. Indicaremos a data de vigência das atualizações e pediremos novo consentimento para alterações importantes. Para menores de 14 anos, o responsável deve ler e aceitar a política antes do uso de recursos que tratem dados pessoais.</p>
+<aside id="delete-pt-BR"><a href="mailto:recarp@163.com?subject=Solicitar%20exclus%C3%A3o%20do%20feedback%20e%20dos%20anexos%20do%20Zeus">Solicitar exclusão do feedback e dos anexos do Zeus</a></aside>
+</article>
+<hr>
+<article id="pt-PT" lang="pt-PT">
+<h1>Política de privacidade do Zeus para Android</h1>
+<p>A versão 2 aplica-se desde a publicação ao Zeus para Android (com.ssh.an.zeus) e aos widgets do ecrã principal. O responsável pelo tratamento é Gao Yang (HitPolar). Contacte-nos através de <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Ligações e armazenamento local</h2>
+<p>O Zeus utiliza SSH e SFTP para autenticação nos servidores e anfitriões intermédios escolhidos e para transferir comandos e ficheiros. Pode guardar localmente perfis, credenciais, filas de transferência, histórico de monitorização e excertos de comandos e gravar sessões de terminal. O Android Keystore protege palavras-passe SSH, chaves privadas e frases de acesso. As cópias de segurança manuais no local escolhido excluem palavras-passe SSH e chaves privadas.</p>
+<h2>Transferência paga</h2>
+<p>Paga uma vez para transferir o Zeus a partir do <a href="https://policies.google.com/privacy?hl=pt-PT">Google Play</a>. Todas as funcionalidades estão disponíveis sem iniciar sessão na aplicação nem fazer compras adicionais. A loja gere os pagamentos, o histórico de compras e os reembolsos. O Zeus não recebe dados do cartão nem palavras-passe de pagamento.</p>
+<h2>Partilha de dados</h2>
+<p>Os servidores e destinos escolhidos recebem o que enviar. O Zeus não envia automaticamente conteúdos dos servidores, comandos, palavras-passe ou chaves privadas ao serviço de comentários, nem os utiliza para publicidade ou rastreio entre aplicações.</p>
+<h2>Comentários anónimos</h2>
+<p>Ao enviar o primeiro comentário, o Zeus gera e guarda no dispositivo uma credencial aleatória para esta instalação. Permite consultar conversas, respostas e recibos de leitura por HTTPS no serviço Zeus em recarp.site. É independente do identificador do dispositivo e da conta da loja. Desinstalar a aplicação ou limpar os dados retira o acesso ao histórico, mas mantém a cópia no servidor.</p>
+<p>Os rascunhos ficam no dispositivo. Ao enviar uma mensagem, o serviço recebe o texto, até duas imagens selecionadas, a categoria, o idioma da aplicação e o identificador do pedido. Para limitar temporariamente a frequência dos pedidos, utiliza uma impressão digital do endereço IP calculada com uma chave secreta, sem guardar o endereço. Conserva mensagens e anexos enquanto forem necessários para resolver problemas, apresentar o histórico ou cumprir obrigações legais.</p>
+<h2>Permissões e atividade em segundo plano</h2>
+<p>A rede e o seu estado permitem estabelecer e restabelecer ligações e enviar comentários. O seletor do sistema só dá acesso aos ficheiros, pastas e fotografias escolhidos. O bloqueio da aplicação recebe apenas o resultado da autenticação biométrica ou do dispositivo. A monitorização e os widgets ativados podem recolher medições em segundo plano por SSH. Os alertas de recursos podem enviar notificações e ser retomados após um reinício.</p>
+<h2>Conservação e direitos</h2>
+<p>Elimine dados locais no Zeus ou nas definições do Android. Nas definições, abra a Política de Privacidade para retirar o consentimento. Antes do consentimento e após a sua retirada, ficam suspensas as ligações, medições em segundo plano, leituras dos widgets e os comentários. Os dados locais mantêm-se.</p>
+<p>Envie um e-mail para consultar, corrigir, copiar ou apagar dados, ou apresentar uma reclamação. Pode indicar o número do comentário. Respondemos no prazo de 15 dias úteis. Indicaremos a data de entrada em vigor das alterações e pediremos novo consentimento para alterações substanciais. Para menores de 14 anos, o representante legal deve ler e aceitar esta política antes da utilização de funcionalidades que tratem dados pessoais.</p>
+<aside id="delete-pt-PT"><a href="mailto:recarp@163.com?subject=Pedir%20a%20elimina%C3%A7%C3%A3o%20dos%20coment%C3%A1rios%20e%20anexos%20do%20Zeus">Pedir a eliminação dos comentários e anexos do Zeus</a></aside>
+</article>
+<hr>
+<article id="ru" lang="ru">
+<h1>Политика конфиденциальности Zeus для Android</h1>
+<p>Редакция 2 действует с даты публикации и распространяется на Zeus для Android (com.ssh.an.zeus) и его виджеты. За обработку данных отвечает Gao Yang (HitPolar). Для связи пишите на <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Подключения и локальное хранение</h2>
+<p>Zeus использует SSH и SFTP для аутентификации на выбранных серверах и промежуточных узлах и для передачи команд и файлов. На устройстве можно хранить профили, учётные данные, очереди передачи, историю мониторинга и фрагменты команд, а также записывать сеансы терминала. Android Keystore защищает пароли SSH, закрытые ключи и кодовые фразы. В резервные копии, которые вы вручную сохраняете в выбранном месте, не входят пароли SSH и закрытые ключи.</p>
+<h2>Платная загрузка</h2>
+<p>Загрузка Zeus из <a href="https://policies.google.com/privacy?hl=ru">Google Play</a> оплачивается один раз. Все функции доступны без входа в приложение и дополнительных покупок. Платежи, историю покупок и возвраты обрабатывает магазин. Zeus не получает данные карт или платёжные пароли.</p>
+<h2>Передача данных</h2>
+<p>Выбранные серверы и места назначения получают отправленные вами данные. Zeus не отправляет содержимое серверов, команды, пароли и закрытые ключи в службу обратной связи автоматически и не использует их для рекламы или отслеживания в других приложениях.</p>
+<h2>Анонимная обратная связь</h2>
+<p>При первой отправке обращения Zeus создаёт и сохраняет на устройстве случайный ключ для этой установки. Он открывает доступ по HTTPS к переписке, ответам и отметкам о прочтении в службе Zeus на recarp.site. Ключ не связан с идентификатором устройства или аккаунтом магазина. Удалив приложение или очистив его данные, вы потеряете доступ к переписке, но копия на сервере сохранится.</p>
+<p>Черновики остаются на устройстве. При отправке служба получает текст, до двух выбранных изображений, категорию, язык приложения и идентификатор запроса. Для кратковременного ограничения частоты запросов она использует хеш IP-адреса с секретным ключом, не сохраняя сам адрес. Сообщения и вложения хранятся, пока это необходимо для решения вопроса, показа истории или исполнения закона.</p>
+<h2>Разрешения и фоновая работа</h2>
+<p>Доступ к сети и сведения о её состоянии нужны для подключения, восстановления связи и обратной связи. Система даёт доступ только к выбранным файлам, папкам и фото. Для разблокировки приложение получает только результат проверки устройством или биометрии. Включённые мониторинг и виджеты могут собирать показатели по SSH в фоне. Оповещения о ресурсах могут использовать уведомления и возобновляться после перезапуска.</p>
+<h2>Сроки хранения и ваши права</h2>
+<p>Удалить локальные данные можно в Zeus или настройках Android. Для отзыва согласия откройте политику конфиденциальности в настройках. До согласия и после его отзыва подключения, фоновый сбор показателей, их вывод в виджетах и обратная связь приостановлены. Локальные данные сохраняются.</p>
+<p>Напишите нам, чтобы получить доступ к данным, исправить, скопировать или удалить их либо подать жалобу. Можно указать номер обращения. Мы ответим в течение 15 рабочих дней. Мы укажем дату вступления изменений в силу и повторно запросим согласие при существенных изменениях. Для детей младше 14 лет законный представитель должен прочитать и принять политику до использования функций обработки персональных данных.</p>
+<aside id="delete-ru"><a href="mailto:recarp@163.com?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%B2%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%B2%20Zeus">Запросить удаление обращений и вложений в Zeus</a></aside>
+</article>
+<hr>
+<article id="sv" lang="sv">
+<h1>Integritetspolicy för Zeus för Android</h1>
+<p>Version 2 gäller från publiceringen för Zeus för Android (com.ssh.an.zeus) och dess widgetar på startskärmen. Gao Yang (HitPolar) är personuppgiftsansvarig. Skriv till <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Anslutningar och lokal lagring</h2>
+<p>Zeus använder SSH och SFTP för autentisering på valda servrar och mellanvärdar och för överföring av kommandon och filer. Du kan spara profiler, inloggningsuppgifter, överföringsköer, övervakningshistorik och kommandoutdrag lokalt och spela in terminalsessioner. Android Keystore skyddar SSH-lösenord, privata nycklar och lösenfraser. Manuella säkerhetskopior på vald plats innehåller inte SSH-lösenord eller privata nycklar.</p>
+<h2>Betald nedladdning</h2>
+<p>Du betalar en gång för att ladda ned Zeus från <a href="https://policies.google.com/privacy?hl=sv">Google Play</a>. Alla funktioner är tillgängliga utan inloggning i appen eller ytterligare köp. Butiken hanterar betalningar, köphistorik och återbetalningar. Zeus får inga kortuppgifter eller betalningslösenord.</p>
+<h2>Datadelning</h2>
+<p>Valda servrar och lagringsplatser tar emot det du skickar. Zeus skickar inte automatiskt serverinnehåll, kommandon, lösenord eller privata nycklar till tjänsten för synpunkter och använder inte dessa uppgifter för reklam eller spårning mellan appar.</p>
+<h2>Anonyma synpunkter</h2>
+<p>Första gången du skickar synpunkter skapar och sparar Zeus en slumpmässig åtkomstnyckel på enheten för den här installationen. Den ger tillgång till konversationer, svar och läskvitton via HTTPS hos Zeus-tjänsten på recarp.site. Den är oberoende av enhetens id och butikskontot. Om du avinstallerar appen eller rensar appdata förlorar du åtkomsten till historiken. Serverkopian finns kvar.</p>
+<p>Utkast finns kvar på enheten. Vid sändning får tjänsten texten, upp till två valda bilder, kategori, appspråk och förfrågnings-id. För att tillfälligt begränsa antalet förfrågningar använder tjänsten ett hashvärde av IP-adressen beräknat med en hemlig nyckel. Själva adressen sparas inte. Meddelanden och bilagor sparas så länge det behövs för ärendet, historiken eller enligt lag.</p>
+<h2>Behörigheter och bakgrundsaktivitet</h2>
+<p>Nätverket och dess status används för anslutning, återanslutning och synpunkter. Systemet ger bara åtkomst till valda filer, mappar och foton. Applåset får bara resultatet av enhetens eller den biometriska autentiseringen. Aktiverad övervakning och widgetar kan mäta i bakgrunden via SSH. Resursvarningar kan använda aviseringar och återupptas efter omstart.</p>
+<h2>Lagringstid och rättigheter</h2>
+<p>Radera lokala data i Zeus eller Androids inställningar. Återkalla samtycket under Integritetspolicy i inställningarna. Före samtycke och efter återkallelse pausas anslutningar, bakgrundsmätningar, widgetvärden och synpunkter. Lokala data bevaras.</p>
+<p>Mejla oss för att få tillgång till uppgifter, begära rättelse, kopia eller radering eller lämna klagomål. Du kan ange ärendenumret. Vi svarar inom 15 arbetsdagar. Vi anger när ändringar träder i kraft och ber om nytt samtycke vid väsentliga ändringar. För barn under 14 år ska en vårdnadshavare läsa och godkänna policyn innan funktioner som behandlar personuppgifter används.</p>
+<aside id="delete-sv"><a href="mailto:recarp@163.com?subject=Beg%C3%A4r%20radering%20av%20synpunkter%20och%20bilagor%20i%20Zeus">Begär radering av synpunkter och bilagor i Zeus</a></aside>
+</article>
+<hr>
+<article id="th" lang="th">
+<h1>นโยบายความเป็นส่วนตัวของ Zeus บน Android</h1>
+<p>ฉบับที่ 2 มีผลตั้งแต่วันที่เผยแพร่ ครอบคลุม Zeus สำหรับ Android (com.ssh.an.zeus) และวิดเจ็ตหน้าจอหลัก ผู้ควบคุมข้อมูลคือ Gao Yang (HitPolar) ติดต่อได้ที่ <a href="mailto:recarp@163.com">recarp@163.com</a></p>
+<h2>การเชื่อมต่อและการเก็บข้อมูลในเครื่อง</h2>
+<p>Zeus ใช้ SSH และ SFTP เพื่อยืนยันตัวตนกับเซิร์ฟเวอร์และโฮสต์ตัวกลางที่คุณเลือก รวมทั้งส่งคำสั่งและไฟล์ คุณเก็บโปรไฟล์ ข้อมูลเข้าสู่ระบบ คิวโอนย้าย ประวัติการตรวจสอบ และชุดคำสั่งในเครื่องได้ รวมถึงเลือกบันทึกเซสชันเทอร์มินัลได้ Android Keystore ปกป้องรหัสผ่าน SSH คีย์ส่วนตัวและวลีรหัสผ่าน ข้อมูลสำรองที่ส่งออกเองไปยังตำแหน่งที่เลือกจะไม่รวมรหัสผ่าน SSH หรือคีย์ส่วนตัว</p>
+<h2>ดาวน์โหลดแบบชำระเงิน</h2>
+<p>คุณจ่ายครั้งเดียวเพื่อดาวน์โหลด Zeus จาก <a href="https://policies.google.com/privacy?hl=th">Google Play</a> และใช้ได้ทุกฟังก์ชันโดยไม่ต้องลงชื่อเข้าใช้แอปหรือซื้อเพิ่ม ร้านค้าดูแลการชำระเงิน ประวัติการซื้อและการคืนเงิน Zeus ไม่ได้รับข้อมูลบัตรหรือรหัสผ่านชำระเงิน</p>
+<h2>การแชร์ข้อมูล</h2>
+<p>เซิร์ฟเวอร์และปลายทางที่เลือกจะได้รับสิ่งที่คุณส่ง Zeus ไม่ส่งเนื้อหาในเซิร์ฟเวอร์ คำสั่ง รหัสผ่าน หรือคีย์ส่วนตัวไปยังบริการรับความคิดเห็นโดยอัตโนมัติ และไม่ใช้ข้อมูลเหล่านี้เพื่อโฆษณาหรือติดตามข้ามแอป</p>
+<h2>ความคิดเห็นแบบไม่ระบุชื่อ</h2>
+<p>เมื่อส่งความคิดเห็นครั้งแรก Zeus จะสร้างและเก็บรหัสยืนยันแบบสุ่มสำหรับการติดตั้งครั้งนี้ในเครื่อง รหัสนี้ใช้ผ่าน HTTPS กับบริการ Zeus ที่ recarp.site เพื่อดูบทสนทนา คำตอบ และสถานะการอ่าน โดยไม่เชื่อมโยงกับรหัสอุปกรณ์หรือบัญชีร้านค้า การถอนการติดตั้งหรือล้างข้อมูลแอปจะทำให้คุณเข้าถึงประวัติเดิมไม่ได้ แต่ไม่ได้ลบสำเนาบนเซิร์ฟเวอร์</p>
+<p>ฉบับร่างอยู่ในเครื่อง เมื่อส่งข้อความ บริการจะได้รับข้อความ รูปที่เลือกไม่เกินสองรูป หมวดหมู่ ภาษาของแอป และรหัสคำขอ บริการใช้ค่าแฮชของที่อยู่ IP ที่คำนวณด้วยคีย์ลับเพื่อจำกัดความถี่คำขอชั่วคราว โดยไม่เก็บที่อยู่จริง ข้อความและไฟล์แนบจะถูกเก็บเท่าที่จำเป็นเพื่อแก้ปัญหา แสดงประวัติ หรือปฏิบัติตามกฎหมาย</p>
+<h2>สิทธิ์และการทำงานเบื้องหลัง</h2>
+<p>เครือข่ายและสถานะการเชื่อมต่อใช้สำหรับเชื่อมต่อ เชื่อมต่อใหม่ และส่งความคิดเห็น ระบบให้สิทธิ์เฉพาะไฟล์ โฟลเดอร์ หรือรูปที่เลือก การล็อกแอปรับเพียงผลการยืนยันด้วยอุปกรณ์หรือข้อมูลชีวมิติ เมื่อเปิดการตรวจสอบหรือวิดเจ็ต แอปอาจเก็บค่าผ่าน SSH เบื้องหลัง การเตือนทรัพยากรอาจใช้การแจ้งเตือนและทำงานต่อหลังรีสตาร์ต</p>
+<h2>ระยะเวลาเก็บข้อมูลและสิทธิของคุณ</h2>
+<p>คุณลบข้อมูลในเครื่องได้ใน Zeus หรือการตั้งค่า Android ถอนความยินยอมได้ที่นโยบายความเป็นส่วนตัวในการตั้งค่า ก่อนยินยอมและหลังถอนความยินยอม แอปจะพักการเชื่อมต่อ การวัดค่าเบื้องหลัง การแสดงค่าในวิดเจ็ต และความคิดเห็น โดยข้อมูลในเครื่องยังอยู่</p>
+<p>คุณส่งอีเมลเพื่อขอเข้าถึง แก้ไข คัดลอก หรือลบข้อมูล หรือร้องเรียนได้ โดยระบุหมายเลขความคิดเห็นได้หากเกี่ยวข้อง เราจะตอบภายใน 15 วันทำการ เมื่อแก้ไขนโยบายจะแจ้งวันที่มีผลและขอความยินยอมอีกครั้งหากมีการเปลี่ยนแปลงสำคัญ ผู้ปกครองต้องอ่านและยอมรับนโยบายก่อนที่ผู้มีอายุต่ำกว่า 14 ปีจะใช้ฟังก์ชันที่เกี่ยวข้องกับข้อมูลส่วนบุคคล</p>
+<aside id="delete-th"><a href="mailto:recarp@163.com?subject=%E0%B8%82%E0%B8%AD%E0%B8%A5%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%99%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20Zeus">ขอลบความคิดเห็นและไฟล์แนบของ Zeus</a></aside>
+</article>
+<hr>
+<article id="tr" lang="tr">
+<h1>Android için Zeus gizlilik politikası</h1>
+<p>Sürüm 2, yayımlandığı tarihten itibaren Android için Zeus (com.ssh.an.zeus) ve ana ekran widget’ları için geçerlidir. Veri sorumlusu Gao Yang’dır (HitPolar). İletişim adresi <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Bağlantılar ve yerel depolama</h2>
+<p>Zeus, seçtiğiniz sunucularda ve ara makinelerde kimlik doğrulamak, komut ve dosya aktarmak için SSH ve SFTP kullanır. Profilleri, kimlik bilgilerini, aktarım kuyruklarını, izleme geçmişini ve komut parçalarını cihazda saklayabilir, terminal oturumlarını kaydedebilirsiniz. Android Keystore, SSH parolalarını, özel anahtarları ve anahtar parolalarını korur. Seçtiğiniz konuma elle aktarılan yedekler SSH parolalarını ve özel anahtarları içermez.</p>
+<h2>Ücretli indirme</h2>
+<p>Zeus’u <a href="https://policies.google.com/privacy?hl=tr">Google Play</a> üzerinden indirmek için bir kez ödeme yaparsınız. Uygulamada oturum açmadan veya ek bir satın alma yapmadan tüm özellikleri kullanabilirsiniz. Ödemeleri, satın alma geçmişini ve iadeleri mağaza yönetir. Zeus kart bilgilerinizi veya ödeme parolalarınızı almaz.</p>
+<h2>Veri paylaşımı</h2>
+<p>Seçtiğiniz sunucular ve dosya hedefleri gönderdiğiniz içeriği alır. Zeus, sunucu içeriğini, komutları, parolaları veya özel anahtarları geri bildirim hizmetine otomatik olarak göndermez ve bunları reklam ya da uygulamalar arası takip için kullanmaz.</p>
+<h2>Anonim geri bildirim</h2>
+<p>İlk geri bildiriminizi gönderdiğinizde Zeus bu kuruluma özgü rastgele bir erişim anahtarı oluşturup cihazda saklar. Anahtar, recarp.site üzerindeki Zeus hizmetinde yazışmaları, yanıtları ve okundu bilgisini HTTPS üzerinden görüntülemenizi sağlar. Cihaz kimliğinizden ve mağaza hesabınızdan bağımsızdır. Uygulamayı kaldırmak veya verilerini temizlemek geçmişe erişiminizi sonlandırır ancak sunucudaki kopyayı silmez.</p>
+<p>Taslaklar cihazda kalır. Gönderdiğinizde hizmet metni, seçtiğiniz en fazla iki resmi, kategoriyi, uygulama dilini ve istek kimliğini alır. İstek sıklığını geçici olarak sınırlamak için IP adresinin gizli bir anahtarla hesaplanan özetini kullanır ve adresin kendisini saklamaz. Mesaj ve ekler sorun çözümü, geçmişin gösterilmesi veya yasal yükümlülükler için gereken süre boyunca saklanır.</p>
+<h2>İzinler ve arka plan etkinliği</h2>
+<p>Ağ erişimi ve durumu bağlantı, yeniden bağlanma ve geri bildirim için kullanılır. Sistem yalnızca seçtiğiniz dosya, klasör ve fotoğraflara erişim verir. Uygulama kilidi yalnızca cihazla veya biyometrik doğrulamayla elde edilen sonucu alır. Etkin izleme ve widget’lar arka planda SSH ile ölçüm yapabilir. Kaynak uyarıları bildirim gönderebilir ve yeniden başlatma sonrasında devam edebilir.</p>
+<h2>Saklama süresi ve haklarınız</h2>
+<p>Yerel verileri Zeus veya Android ayarlarından silebilirsiniz. Onayınızı ayarlardaki Gizlilik Politikası bölümünden geri çekebilirsiniz. Onaydan önce ve onay geri çekildikten sonra bağlantılar, arka plan ölçümleri, widget değerleri ve geri bildirim duraklatılır. Yerel veriler korunur.</p>
+<p>E-postayla verilerinize erişme, düzeltme, kopya alma veya silme talebinde bulunabilir ya da şikâyetinizi iletebilirsiniz. Geri bildirim numarasını ekleyebilirsiniz. 15 iş günü içinde yanıt veririz. Değişikliklerin yürürlük tarihini bildirir, önemli değişiklikler için yeniden onay isteriz. 14 yaşından küçükler kişisel veri işleyen özellikleri kullanmadan önce veli veya vasi politikayı okuyup kabul etmelidir.</p>
+<aside id="delete-tr"><a href="mailto:recarp@163.com?subject=Zeus%20geri%20bildirimlerinin%20ve%20eklerinin%20silinmesini%20iste">Zeus geri bildirimlerinin ve eklerinin silinmesini iste</a></aside>
+</article>
+<hr>
+<article id="uk" lang="uk">
+<h1>Політика конфіденційності Zeus для Android</h1>
+<p>Редакція 2 діє від дня публікації та поширюється на Zeus для Android (com.ssh.an.zeus) і його віджети. Володілець персональних даних — Gao Yang (HitPolar). Пишіть на <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Підключення та локальне зберігання</h2>
+<p>Zeus використовує SSH і SFTP для автентифікації на вибраних серверах і проміжних вузлах та передавання команд і файлів. На пристрої можна зберігати профілі, облікові дані, черги передавання, історію моніторингу й фрагменти команд, а також записувати сеанси термінала. Android Keystore захищає паролі SSH, приватні ключі та парольні фрази. Створені вручну резервні копії у вибраному місці не містять паролів SSH чи приватних ключів.</p>
+<h2>Платне завантаження</h2>
+<p>Ви сплачуєте один раз за завантаження Zeus із <a href="https://policies.google.com/privacy?hl=uk">Google Play</a>. Усі функції доступні без входу в застосунок і додаткових покупок. Магазин обробляє платежі, історію покупок та повернення коштів. Zeus не отримує реквізитів картки чи платіжних паролів.</p>
+<h2>Передавання даних</h2>
+<p>Вибрані сервери й місця призначення отримують надіслані вами дані. Zeus не надсилає автоматично вміст серверів, команди, паролі чи приватні ключі до служби відгуків і не використовує їх для реклами або відстеження між застосунками.</p>
+<h2>Анонімні відгуки</h2>
+<p>Коли ви вперше надсилаєте відгук, Zeus створює й зберігає на пристрої випадковий ключ доступу для цієї інсталяції. Він дає змогу переглядати листування, відповіді й позначки про прочитання через HTTPS у службі Zeus на recarp.site. Ключ не пов’язаний з ідентифікатором пристрою чи обліковим записом магазину. Видаливши застосунок або очистивши дані, ви втратите доступ до історії, але копія на сервері залишиться.</p>
+<p>Чернетки залишаються на пристрої. Під час надсилання служба отримує текст, до двох вибраних зображень, категорію, мову застосунку й ідентифікатор запиту. Для тимчасового обмеження частоти запитів вона використовує хеш IP-адреси, обчислений із секретним ключем, не зберігаючи саму адресу. Повідомлення й вкладення зберігаються стільки, скільки потрібно для розв’язання проблем, показу історії або виконання вимог закону.</p>
+<h2>Дозволи й робота у фоновому режимі</h2>
+<p>Мережа та її стан потрібні для підключення, відновлення зв’язку й надсилання відгуків. Система надає доступ лише до вибраних файлів, папок і фото. Блокування застосунку отримує лише результат перевірки засобами пристрою чи біометрії. Увімкнені моніторинг і віджети можуть збирати показники у фоні через SSH. Сповіщення про ресурси можуть відновлюватися після перезапуску.</p>
+<h2>Строки зберігання та ваші права</h2>
+<p>Видалити локальні дані можна в Zeus або налаштуваннях Android. Щоб відкликати згоду, відкрийте політику конфіденційності в налаштуваннях. До надання згоди й після її відкликання підключення, фонові вимірювання, показ даних у віджетах і відгуки призупиняються. Локальні дані зберігаються.</p>
+<p>Напишіть нам, щоб отримати доступ до даних, виправити чи видалити їх, одержати копію або подати скаргу. Можна вказати номер відгуку. Відповімо протягом 15 робочих днів. Ми зазначимо дату набрання чинності змінами й повторно запитаємо згоду на істотні зміни. Для дітей до 14 років законний представник має прочитати та прийняти політику до використання функцій, що обробляють персональні дані.</p>
+<aside id="delete-uk"><a href="mailto:recarp@163.com?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%82%20%D0%BD%D0%B0%20%D0%B2%D0%B8%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F%20%D0%B2%D1%96%D0%B4%D0%B3%D1%83%D0%BA%D1%96%D0%B2%20%D1%96%20%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D1%8C%20%D1%83%20Zeus">Запит на видалення відгуків і вкладень у Zeus</a></aside>
+</article>
+<hr>
+<article id="vi" lang="vi">
+<h1>Chính sách quyền riêng tư của Zeus trên Android</h1>
+<p>Bản 2 có hiệu lực từ ngày công bố, áp dụng cho Zeus trên Android (com.ssh.an.zeus) và các tiện ích trên màn hình chính. Bên kiểm soát dữ liệu là Gao Yang (HitPolar). Vui lòng liên hệ <a href="mailto:recarp@163.com">recarp@163.com</a>.</p>
+<h2>Kết nối và lưu trữ cục bộ</h2>
+<p>Zeus dùng SSH và SFTP để xác thực với máy chủ và máy trung chuyển bạn chọn cũng như truyền lệnh và tệp. Bạn có thể lưu hồ sơ, thông tin xác thực, hàng đợi truyền, lịch sử giám sát và đoạn lệnh trên thiết bị, đồng thời chọn ghi lại phiên dòng lệnh. Android Keystore bảo vệ mật khẩu SSH, khóa riêng và cụm mật khẩu. Bản sao lưu thủ công tại vị trí bạn chọn không chứa mật khẩu SSH hoặc khóa riêng.</p>
+<h2>Tải xuống có trả phí</h2>
+<p>Bạn trả phí một lần để tải Zeus từ <a href="https://policies.google.com/privacy?hl=vi">Google Play</a> và có thể dùng mọi tính năng mà không cần đăng nhập vào ứng dụng hay mua thêm. Cửa hàng quản lý thanh toán, lịch sử mua hàng và hoàn tiền. Zeus không nhận thông tin thẻ hoặc mật khẩu thanh toán.</p>
+<h2>Chia sẻ dữ liệu</h2>
+<p>Máy chủ và nơi lưu tệp bạn chọn nhận nội dung bạn gửi. Zeus không tự động gửi nội dung máy chủ, lệnh, mật khẩu hoặc khóa riêng cho dịch vụ phản hồi và không dùng dữ liệu này để quảng cáo hoặc theo dõi giữa các ứng dụng.</p>
+<h2>Phản hồi ẩn danh</h2>
+<p>Khi bạn gửi phản hồi lần đầu, Zeus tạo và lưu trên thiết bị một mã xác thực ngẫu nhiên dành riêng cho lần cài đặt này. Mã được dùng qua HTTPS với dịch vụ Zeus tại recarp.site để xem cuộc trò chuyện, câu trả lời và trạng thái đã đọc. Mã không liên kết với ID thiết bị hoặc tài khoản cửa hàng. Khi gỡ ứng dụng hoặc xóa dữ liệu, bạn sẽ mất quyền truy cập lịch sử, nhưng bản sao trên máy chủ vẫn còn.</p>
+<p>Bản nháp ở lại thiết bị. Khi gửi, dịch vụ nhận văn bản, tối đa hai ảnh bạn chọn, danh mục, ngôn ngữ ứng dụng và mã yêu cầu. Để tạm thời giới hạn tần suất yêu cầu, dịch vụ dùng giá trị băm của địa chỉ IP tạo bằng khóa bí mật và không lưu địa chỉ gốc. Tin nhắn và tệp đính kèm chỉ được lưu trong thời gian cần thiết để xử lý vấn đề, hiển thị lịch sử hoặc tuân thủ pháp luật.</p>
+<h2>Quyền và hoạt động nền</h2>
+<p>Mạng và trạng thái mạng được dùng để kết nối, kết nối lại và gửi phản hồi. Bộ chọn hệ thống chỉ cấp quyền truy cập tệp, thư mục hoặc ảnh bạn chọn. Khóa ứng dụng chỉ nhận kết quả xác thực thiết bị hoặc sinh trắc học. Khi bật, tính năng giám sát và tiện ích có thể thu thập số liệu qua SSH ở chế độ nền. Cảnh báo tài nguyên có thể gửi thông báo và tiếp tục sau khi khởi động lại.</p>
+<h2>Thời hạn lưu trữ và quyền của bạn</h2>
+<p>Bạn có thể xóa dữ liệu cục bộ trong Zeus hoặc phần cài đặt Android. Mở Chính sách quyền riêng tư trong cài đặt để rút lại sự đồng ý. Trước khi đồng ý và sau khi rút lại, kết nối, đo lường nền, hiển thị số liệu trên tiện ích và phản hồi sẽ tạm dừng. Dữ liệu cục bộ vẫn được giữ lại.</p>
+<p>Hãy gửi email để yêu cầu truy cập, sửa, sao chép hoặc xóa dữ liệu hay khiếu nại. Bạn có thể ghi kèm mã phản hồi. Chúng tôi trả lời trong vòng 15 ngày làm việc. Mỗi lần cập nhật sẽ ghi ngày hiệu lực và chúng tôi sẽ xin lại sự đồng ý khi có thay đổi quan trọng. Người giám hộ cần đọc và chấp thuận chính sách trước khi trẻ dưới 14 tuổi dùng tính năng xử lý dữ liệu cá nhân.</p>
+<aside id="delete-vi"><a href="mailto:recarp@163.com?subject=Y%C3%AAu%20c%E1%BA%A7u%20x%C3%B3a%20ph%E1%BA%A3n%20h%E1%BB%93i%20v%C3%A0%20t%E1%BB%87p%20%C4%91%C3%ADnh%20k%C3%A8m%20trong%20Zeus">Yêu cầu xóa phản hồi và tệp đính kèm trong Zeus</a></aside>
 </article>
 </body>
 </html>
