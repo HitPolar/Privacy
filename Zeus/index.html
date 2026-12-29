@@ -18,7 +18,7 @@ a { color: #006e59; } @media (prefers-color-scheme: dark) { a { color: #6ee3bf; 
 <nav aria-label="Language"><a href="#zh" lang="zh-Hans">简体中文</a><a href="#en" lang="en">English</a></nav>
 <article id="zh" lang="zh-Hans">
 <h1>Zeus 隐私政策</h1>
-<p>更新于 2026 年 12 月 17 日。适用于 iPhone、iPad 和 Mac 上的 Zeus、小组件与分享扩展。</p>
+<p>更新于 2026 年 12 月 29 日。适用于 iPhone、iPad 和 Mac 上的 Zeus、小组件与分享扩展。可用功能因平台和版本而异。</p>
 <p>本政策说明 Recarp 提供的 Zeus 如何处理你的信息。你可以在设备上管理主机、命令和文件。连接服务器、导入云主机、同步、共享或提交反馈时，数据会按你的操作发送给下文列出的接收方。Zeus 不使用这些数据投放广告或进行跨应用追踪。</p>
 
 <h2>服务器、终端和本地网络</h2>
@@ -38,10 +38,11 @@ a { color: #006e59; } @media (prefers-color-scheme: dark) { a { color: #6ee3bf; 
 <p>所有者可以授予只读或编辑权限，并通过系统共享面板管理参与者或停止共享。撤销权限会阻止后续共享访问，无法收回参与者已经复制或导出的内容。</p>
 
 <h2>导入云主机</h2>
-<p>从腾讯云、阿里云、AWS 或 DigitalOcean 导入时，Zeus 使用你提供的密钥标识、请求签名或访问令牌直接向所选厂商查询实例。部分请求包含地域和临时安全令牌。请使用只读权限。厂商按其政策处理这些请求。Zeus 将清单用于预览与去重，只把你勾选的条目导入工作区。导入凭据不随主机配置保存，也不会发送到 Recarp 的反馈服务。</p>
+<p>从腾讯云、阿里云、AWS、DigitalOcean 或 Microsoft Azure 导入时，Zeus 使用你提供的密钥标识、请求签名或访问令牌直接向所选厂商查询实例。部分请求包含地域和临时安全令牌。导入 Azure 时，Zeus 使用订阅 ID 和临时访问令牌向你选择的 Azure 环境查询虚拟机、网卡和公网 IP 地址。请使用只读权限。厂商按其政策处理这些请求。</p>
+<p>Zeus 仅导入你勾选的主机。为了识别重复导入，Zeus 会根据云平台、地域和实例标识生成摘要，并将摘要保存在主机配置中。启用 iCloud 同步后，摘要随主机配置同步。导入凭据不随主机配置保存，也不会发送到 Recarp 的反馈服务。</p>
 
 <h2>历史、听写和命令草稿</h2>
-<p>Zeus 在本机保留最多 500 条终端历史记录，可包含命令、主机、账户、目录和容器信息，用于搜索和建议。你可以在历史中删除记录。主动录制的会话可能包含敏感输出，可以单独删除。日志清理遵循你选择的保留期限，固定的日志需手动处理。</p>
+<p>Zeus 在本机保留最多 500 条终端历史记录，可包含命令、主机、账户、目录和容器信息，用于搜索和建议。你可以按主机、账户或目录清理记录，也可以暂停当前 Shell 的命令记录。暂停不影响远端命令历史或单独录制的会话日志。录制的日志可能包含敏感输出，可以单独删除。日志清理遵循你选择的保留期限，固定的日志需手动处理。</p>
 <p>在支持的设备上，听写经你授权使用麦克风和系统端侧语音识别，命令草稿由设备上的模型根据你输入的请求生成。Zeus 不将录音、请求或终端内容发送给云端 AI 服务。保存请求默认关闭，开启后本机最多保留 20 条，你可以清空或关闭保存。你自行启动的远端命令行助手可能向其服务提供方发送数据，请查看该工具的设置。</p>
 
 <h2>文件、分享扩展和桌面显示</h2>
@@ -49,7 +50,9 @@ a { color: #006e59; } @media (prefers-color-scheme: dark) { a { color: #6ee3bf; 
 <p>小组件通过本机共享存储获取主机和监控数据，也可直接向已配置的主机刷新数据。小组件和实时活动可能在桌面、锁屏或灵动岛显示主机名称、指标或会话进度。你可以移除小组件，或在系统设置中限制这些显示。</p>
 
 <h2>购买和恢复购买</h2>
-<p>Apple 处理付款和订阅。Zeus 根据 Apple 返回的商品、试用资格和经验证的交易信息显示价格、开通或恢复 Pro 权益。Apple 可通过商店服务器通知向 Recarp 提供交易标识、商品和订阅状态等信息，用于核对订单和状态变化。Zeus 不会收到你的付款卡资料。你可以在 Apple 账户中管理订阅。</p>
+<p>Apple 处理付款和订阅。Zeus 根据 Apple 返回的商品、试用资格和经验证的交易信息显示价格、开通或恢复 Pro 权益。Zeus 不会收到你的付款卡资料。你可以在 Apple 账户中管理订阅。</p>
+<p>Recarp 在服务器上保存 Apple 签名的商店通知及其中的购买和续订记录，用于核对订单、退款和订阅状态，并汇总销售情况。记录可包含商品、金额、币种、交易时间、交易编号和订阅状态。Apple 还可能提供一个专用于 Zeus 的标识（<code>appTransactionId</code>），可将同一 Apple 账户在不同设备上的 Zeus 购买记录关联起来。这个标识不包含你的 Apple 账户邮箱或密码。</p>
+<p>这些记录目前没有固定的自动删除期限，卸载 Zeus 或取消订阅不会自动删除它们。你可以通过下方邮箱申请查阅或删除 Recarp 保存的记录。请勿发送密码、验证码或付款卡资料。删除 Recarp 的记录不会取消 Apple 订阅或清除 Apple 的购买历史。</p>
 
 <h2>帮助与反馈</h2>
 <p>提交时，你输入的文字、主动选择的最多两张图片、反馈类别、界面语言和请求编号会发送到 recarp.site。服务使用本次安装专属的凭证关联反馈和回复。草稿先保存在设备上。反馈服务不会自动附上终端内容、服务器文件、密码或私钥。请先遮盖截图和文字中的敏感信息。</p>
@@ -62,7 +65,7 @@ a { color: #006e59; } @media (prefers-color-scheme: dark) { a { color: #6ee3bf; 
 <hr>
 <article id="en" lang="en">
 <h1>Zeus Privacy Policy</h1>
-<p>Updated December 17, 2026. This policy covers Zeus, its widgets and its share extension on iPhone, iPad and Mac.</p>
+<p>Updated December 29, 2026. This policy covers Zeus, its widgets and its share extension on iPhone, iPad and Mac. Available features vary by platform and version.</p>
 <p>This policy explains how Zeus, provided by Recarp, handles your information. You can manage hosts, commands and files on your device. When you connect, import cloud hosts, sync, share or send feedback, Zeus sends information to the recipients described below. Zeus does not use this information for advertising or cross-app tracking.</p>
 
 <h2>Servers, terminals and local networks</h2>
@@ -82,10 +85,11 @@ a { color: #006e59; } @media (prefers-color-scheme: dark) { a { color: #6ee3bf; 
 <p>Owners can grant read-only or editing access, manage participants or stop sharing in the system sharing panel. Revoking access prevents further access to the share. It cannot recall copies or exports that participants have already made.</p>
 
 <h2>Cloud host imports</h2>
-<p>When you import from Tencent Cloud, Alibaba Cloud, AWS or DigitalOcean, Zeus queries the selected provider directly using key identifiers, request signatures or access tokens you supply or authorize. Requests may include a region and temporary security token. Use read-only permissions. The provider processes the requests under its own policy. Zeus previews the inventory, checks for duplicates and imports only the entries you select. Import credentials are not saved in host profiles or sent to Recarp’s feedback service.</p>
+<p>When you import from Tencent Cloud, Alibaba Cloud, AWS, DigitalOcean or Microsoft Azure, Zeus queries the selected provider directly using key identifiers, request signatures or access tokens you supply or authorize. Requests may include a region and temporary security token. For Azure, Zeus uses your subscription ID and temporary access token to list virtual machines, network interfaces and public IP addresses in the Azure environment you select. Use read-only permissions. The provider processes the requests under its own policy.</p>
+<p>Zeus imports only the hosts you select. To detect duplicate imports, Zeus stores a hash of the cloud provider, region and instance identifier in each imported host’s profile. If you enable iCloud sync, this hash syncs with the profile. Import credentials are not saved in host profiles or sent to Recarp’s feedback service.</p>
 
 <h2>History, dictation and command drafts</h2>
-<p>Zeus keeps up to 500 terminal history entries on this device for search and suggestions. Entries can include commands, hosts, accounts, directories and container details. You can delete entries in history. Session recordings you start may contain sensitive output. You can delete them individually. Automatic cleanup uses the retention period you select. Pinned logs require manual management.</p>
+<p>Zeus keeps up to 500 terminal history entries on this device for search and suggestions. Entries can include commands, hosts, accounts, directories and container details. You can clear history by host, account or directory, or pause command history for the current shell. Pausing does not affect history on the remote host or separate session recordings. Recordings may contain sensitive output. You can delete them individually. Automatic cleanup uses the retention period you select. Pinned logs require manual management.</p>
 <p>On supported devices, dictation uses the microphone and on-device speech recognition with your permission. An on-device model can draft commands from your requests. Zeus does not send audio, requests or terminal content to a cloud AI service. Saving requests is off by default. If enabled, it keeps up to 20 requests locally. You can clear them or turn saving off. A remote command-line assistant you launch yourself may send data to its provider. Check that tool’s settings.</p>
 
 <h2>Files, the share extension and system displays</h2>
@@ -93,7 +97,9 @@ a { color: #006e59; } @media (prefers-color-scheme: dark) { a { color: #6ee3bf; 
 <p>Widgets read host information and metrics from local shared storage and may refresh data directly from configured hosts. Widgets and Live Activities may show host names, metrics or session progress on your Home Screen, desktop, Lock Screen or Dynamic Island. You can remove widgets or limit these displays in system settings.</p>
 
 <h2>Purchases and restores</h2>
-<p>Apple handles payments and subscriptions. Zeus uses product details, trial eligibility and verified transactions from Apple to display prices and grant or restore Pro access. Apple may send transaction identifiers, product information and subscription status to Recarp through App Store server notifications to reconcile orders and status changes. Zeus does not receive your payment card details. Manage subscriptions in your Apple Account.</p>
+<p>Apple handles payments and subscriptions. Zeus uses product details, trial eligibility and verified transactions from Apple to display prices and grant or restore Pro access. Zeus does not receive your payment card details. You can manage subscriptions in your Apple Account.</p>
+<p>Recarp stores signed App Store notifications and the purchase and renewal records they contain on its servers to reconcile orders, refunds and subscription status and to summarize sales. Records may include the product, amount, currency, transaction date, transaction identifiers and subscription status. Apple may also include an identifier specific to Zeus (<code>appTransactionId</code>) that can link purchases made with the same Apple Account across devices. This identifier does not contain your Apple Account email address or password.</p>
+<p>These records currently have no fixed automatic deletion date. Uninstalling Zeus or canceling a subscription does not delete them. To request access to or deletion of records Recarp holds, email us at the address below. Never send passwords, verification codes or payment card details. Deleting Recarp’s records does not cancel an Apple subscription or erase your purchase history with Apple.</p>
 
 <h2>Help and feedback</h2>
 <p>When you submit feedback, Zeus sends your text, up to two images you choose, the feedback category, interface language and a request identifier to recarp.site. An installation-specific credential links feedback and replies. Drafts are stored on your device first. The feedback service does not automatically receive terminal output, server files, passwords or private keys. Remove sensitive details from screenshots and text before submitting.</p>
